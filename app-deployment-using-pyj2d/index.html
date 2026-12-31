@@ -152,7 +152,7 @@ Note: browser requires <a class="reference external" href="https://www.java.com/
 </pre></div>
 <p>This executes the applet code using the pawt module in these statements in Applet.py:</p>
 <div class="highlight"><pre><span></span><span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s1">&#39;__main__&#39;</span><span class="p">:</span>
-    <span class="kn">import</span> <span class="nn">pawt</span>
+    <span class="kn">import</span><span class="w"> </span><span class="nn">pawt</span>
     <span class="n">pawt</span><span class="o">.</span><span class="n">test</span><span class="p">(</span><span class="n">Applet</span><span class="p">(),</span> <span class="n">size</span><span class="o">=</span><span class="n">_app_size</span><span class="p">)</span>
 </pre></div>
 <p>To create an applet packaged in a JAR file that can be deployed online, the Python code needs to be compiled to Java bytecode using jythonc that calls the Java compiler to transform the code to .class files, which is currently only possible with Jython 2.2.1. The following command compiles and creates a JAR of the script, which requires a separate standalone jython.jar:</p>

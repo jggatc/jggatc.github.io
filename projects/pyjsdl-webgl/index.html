@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns# fb: https://www.facebook.com/2008/fbml" data-theme-css-base="https://gatc.ca/theme/css" data-theme-dark="slate" data-theme-light="lux" data-theme-dark-styles="slate cyborg darkly superhero" data-bs-theme="dark">
+<head>
+    <title>Pyjsdl-webgl - GATC</title>
+    <!-- Using the latest rendering mode for IE -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link href="https://gatc.ca/images/gatc-logo.png" rel="icon">
+    <link rel="apple-touch-icon" href="https://gatc.ca/images/gatc-logo.png">
+
+<link rel="canonical" href="https://gatc.ca/projects/pyjsdl-webgl/">
+
+        <meta name="author" content="JG" />
+        <meta name="description" content="Pyjsdl module is modelled on Pygame/SDL commands that wraps JavaScript functionality including a WebGL canvas backed by Pixi.js. The module permits scripts coded in Python/Pygame to compile to JavaScript using the Transcrypt compiler, allowing online deployment of Web browser applications without extensive editing of the script. The …" />
+
+    <meta property="og:site_name" content="GATC" />
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="Pyjsdl-webgl"/>
+    <meta property="og:url" content="https://gatc.ca/projects/pyjsdl-webgl/"/>
+    <meta property="og:description" content="Pyjsdl module is modelled on Pygame/SDL commands that wraps JavaScript functionality including a WebGL canvas backed by Pixi.js. The module permits scripts coded in Python/Pygame to compile to JavaScript using the Transcrypt compiler, allowing online deployment of Web browser applications without extensive editing of the script. The …" />
+
+
+
+    <!-- Bootstrap theme -->
+        <link rel="stylesheet" href="https://gatc.ca/theme/css/slate/bootstrap.min.css" id="bootstrap-theme-css" type="text/css"/>
+    <link href="https://gatc.ca/theme/icons/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link href="https://gatc.ca/theme/css/pygments/monokai.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://gatc.ca/theme/css/style.css" type="text/css"/>
+        <link href="https://gatc.ca/theme/css/custom.css" rel="stylesheet">
+
+        <link href="https://gatc.ca/feeds/all.atom.xml" type="application/atom+xml" rel="alternate"
+              title="GATC ATOM Feed"/>
+
+        <link href="https://gatc.ca/feeds/all.rss.xml" type="application/rss+xml" rel="alternate"
+              title="GATC RSS Feed"/>
+
+
+    
+    <!--HTML code insertion in page <head>-->
+        <base href="https://gatc.ca/apps/pyjsdl-webgl/serpentduel/">
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top" aria-label="Main navigation">
+    <div class="container-fluid">
+        <a href="https://gatc.ca/" class="navbar-brand">
+<img class="d-inline-block align-text-top gap-right" src="https://gatc.ca/images/gatc-logo.png" width="24px" alt=""/>                     GATC - Code of Life
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-main" aria-controls="navbar-main" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbar-main">
+            <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="https://gatc.ca/projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://gatc.ca/docs">Docs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://gatc.ca/about">About</a></li>
+            </ul>
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                  <li class="nav-item"><div class="d-flex align-items-center gap-2 flex-wrap">
+  <div class="btn-group btn-group-sm" role="group" aria-label="Theme">
+    <button type="button" class="btn btn-outline-secondary" data-theme-mode="dark" title="Dark theme" aria-label="Dark theme">
+      <i class="bi bi-moon-stars" aria-hidden="true"></i> Dark
+    </button>
+    <button type="button" class="btn btn-outline-secondary" data-theme-mode="light" title="Light theme" aria-label="Light theme">
+      <i class="bi bi-sun" aria-hidden="true"></i> Light
+    </button>
+  </div>
+</div></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Banner -->
+<!-- End Banner -->
+
+<!-- Content Container -->
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-9">
+    <section id="content" class="body">
+        <h1 class="entry-title">Pyjsdl-webgl</h1>
+        
+        <div class="entry-content">
+            <img alt="Pyjsdl Module" class="alignright" src="https://gatc.ca/images/pyjsdl-ts_module.png" />
+<p>Pyjsdl module is modelled on <a class="reference external" href="https://pygame.org/">Pygame</a>/<a class="reference external" href="https://www.libsdl.org">SDL</a> commands that wraps JavaScript functionality including a WebGL canvas backed by Pixi.js. The module permits scripts coded in <a class="reference external" href="https://python.org/">Python</a>/<a class="reference external" href="https://pygame.org/">Pygame</a> to compile to JavaScript using the <a class="reference external" href="https://www.transcrypt.org/">Transcrypt</a> compiler, allowing online deployment of Web browser applications without extensive editing of the script. The Pyjsdl-webgl package is a port of the previous <a class="reference external" href="https://gatc.ca/projects/pyjsdl-ts/">Pyjsdl</a> package for use with Transcrypt with the display path rendered on a WebGL canvas using the Pixi.js library, providing batched sprite rendering, per-surface GPU texture caching, WebGL transforms and filters. Current version of the module supports a substantial portion the Pygame functionality, see the <a class="reference external" href="/projects/pyjsdl-webgl/doc">Pyjsdl API documentation</a> for details. For further information on Pyjsdl-webgl, check the post <a class="reference external" href="https://gatc.ca/usage-of-pyjsdl-with-transcrypt/">Usage of Pyjsdl with Transcrypt</a>.</p>
+<p>The current version of Pyjsdl-webgl is available for <a class="reference external" href="/projects/pyjsdl-webgl/#download">download</a>, and the development version at its <a class="reference external" href="https://github.com/jggatc/pyjsdl-webgl">GitHub repository</a>. Obtain Transcrypt compiler from its <a class="reference external" href="https://www.transcrypt.org/download">site</a>. Pyjsdl-webgl is released under the <a class="reference external" href="https://opensource.org/licenses/MIT">MIT License</a>.</p>
+<p><a class="reference external" href="/projects/pyjsdl-webgl/versions/">Version</a> 0.29 submitted on December 30, 2026</p>
+<hr class="docutils" id="menu" />
+<div class="projects-menu docutils container">
+<div class="project-menu docutils container">
+<div class="project-inner-menu docutils container">
+<div class="project-text docutils container">
+<p class="h2 rubric"><a class="reference external" href="/projects/pyjsdl-webgl/#download">Download</a></p>
+<p class="h2 rubric"><a class="reference external" href="/projects/pyjsdl-webgl/#app">Demo</a></p>
+<p class="h2 rubric"><a class="reference external" href="/projects/pyjsdl-webgl/doc">Documentation</a></p>
+</div>
+</div>
+</div>
+</div>
+<hr class="docutils" id="download" />
+<div class="projects-menu docutils container">
+<div class="project-menu docutils container">
+<div class="project-inner-menu docutils container">
+<div class="project-text docutils container">
+<p class="h2 rubric">Download</p>
+<p class="h4 rubric">Version 0.29</p>
+<p class="h5 rubric"><a class="reference external" href="https://gatc.ca/files/pyjsdl-webgl-0.29.zip">Pyjsdl 0.29</a></p>
+</div>
+</div>
+</div>
+</div>
+<hr class="docutils" id="app" />
+<div class="jsapp-box" data-width="400" data-height="300" id="app-container-serpentduel">
+    <input type="button" value="Launch" id="launch-button" onclick="appScriptLauncher('serpentduel')">
+    <div id="app-title">Pyjsdl Demo</div>
+</div><div class="app-caption docutils container">
+The demo was compiled to JavaScript from a <a class="reference external" href="https://gatc.ca/files/pyjsdl-webgl-demo.zip">script</a> coded in <a class="reference external" href="https://python.org/">Python</a> programming language and the <a class="reference external" href="https://gatc.ca/projects/pyjsdl-webgl/">Pyjsdl</a> module.</div>
+
+        </div>
+    </section>
+        </div>
+        <div class="col-md-3" id="sidebar">
+            <aside>
+<!-- Sidebar -->
+<section class="card">
+  <ul class="list-group list-group-flush">
+
+    <!-- Sidebar/Images -->
+    <li class="list-group-item">
+        <ul class="list-group" id="images">
+                    <a href="https://gatc.ca" target="_blank"><img width="100%" class="img-thumbnail" src="https://gatc.ca/images/gatc.png"/></a>
+        </ul>
+    </li>
+    <!-- End Sidebar/Images -->
+
+<!-- Sidebar/Pages -->
+<li class="list-group-item">
+  <h4><i class="bi bi-house"></i><span class="icon-label">Projects</span></h4>
+  <ul class="list-group" id="pages">
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/microbe/">Microbe</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/replicator/">Replicator Machine</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/neural-construct/">Neural Construct</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/replicant/">Replicant</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/biomorph-entity/">Biomorph Entity</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/genetic-construct/">Genetic Construct</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/nexus/">Nexus</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/cell-matrix/">Cell Matrix</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/biomorph-evolve/">Biomorph Evolve</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/brownian-motion/">Brownian Motion</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/draw-pad/">Draw Pad</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/interphase/">Interphase</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/pyj2d/">PyJ2D</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/pyjsdl/">Pyjsdl</a>
+            </li>
+            <li class="list-group-item">
+              <a href="https://gatc.ca/projects/pyjsdl-ts/">Pyjsdl-ts</a>
+            </li>
+  </ul>
+</li>
+<!-- End Sidebar/Pages -->
+
+<!-- Sidebar/Recent Posts -->
+<li class="list-group-item">
+  <h4><i class="bi bi-house"></i><span class="icon-label">Posts</span></h4>
+  <ul class="list-group" id="recentposts">
+    <li class="list-group-item"><a href="https://gatc.ca/biomorph-entity-app/">Biomorph Entity App</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/brownian-motion-app/">Brownian Motion App</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/biomorph-evolve-app/">Biomorph Evolve App</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/usage-of-pyjsdl-with-transcrypt/">Usage of Pyjsdl with Transcrypt</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/transcrypt-port-of-pyjsdl/">Transcrypt Port of Pyjsdl</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/interphase-cross-platform-gui-module/">Interphase: Cross-platform GUI Module</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/guide-to-pyjs-and-pyjsdl/">Guide to Pyjs and Pyjsdl</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/pyjsdl-demo-apps/">Pyjsdl Demo Apps</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/compile-apps-with-pyjs-and-pyjsdl/">Compile Apps with Pyjs and Pyjsdl</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/deploy-javascript-application-using-pyjsdl/">Deploy JavaScript Application Using Pyjsdl</a></li>
+    <li class="list-group-item"><a href="https://gatc.ca/pyjsdl-python-to-javascript-module/">Pyjsdl: Python-to-JavaScript Module</a></li>
+  </ul>
+</li>
+<!-- End Sidebar/Recent Posts -->
+
+<!-- Sidebar/Links -->
+<li class="list-group-item">
+  <h4><i class="bi bi-box-arrow-up-right"></i><span class="icon-label">Links</span></h4>
+  <ul class="list-group" id="links">
+    <li class="list-group-item">
+      <a href="https://alife.org/" target="_blank">Alife: Artificial Life Society</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://biopython.org/" target="_blank">Biopython Library</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://red3d.com/cwr/boids/" target="_blank">Boids: Swarm Simulation</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://docs.oracle.com/javase/7/docs/api/java/awt/Graphics2D.html" target="_blank">Java 2D Library</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://jython.org/" target="_blank">Jython: Python on Java VM</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://numpy.org/" target="_blank">Numpy: Python Numeric Library</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://getpelican.com/" target="_blank">Pelican: Python Static Site Generator</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://pygame.org/" target="_blank">Pygame Multimedia Library</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://pyjs.org/" target="_blank">Pyjs: Python-to-Javascript Compiler</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://python.org/" target="_blank">Python Programming Language</a>
+    </li>
+    <li class="list-group-item">
+      <a href="https://transcrypt.org/" target="_blank">Transcrypt: Python-to-JavaScript Compiler</a>
+    </li>
+  </ul>
+</li>
+<!-- End Sidebar/Links -->
+  </ul>
+</section>
+<!-- End Sidebar -->            </aside>
+        </div>
+    </div>
+</div>
+<!-- End Content Container -->
+
+<footer>
+   <div class="container-fluid">
+      <hr>
+      <div class="row">
+         <div class="col-10 col-sm-11">
+             
+         </div>
+         <div class="col-2 col-sm-1"><p class="float-end"><i class="bi bi-arrow-up"></i> <a href="https://gatc.ca/projects/pyjsdl-webgl/#">Back to top</a></p></div>
+      </div>
+   </div>
+</footer>
+<script src="https://gatc.ca/theme/js/jquery.min.js"></script>
+
+<!-- Include all compiled plugins (below), or include individual files as needed -->
+<script src="https://gatc.ca/theme/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://gatc.ca/theme/js/theme.js"></script>
+
+    <script src="https://gatc.ca/theme/js/custom.js"></script>
+
+
+
+</body>
+</html>

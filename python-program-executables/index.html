@@ -124,7 +124,7 @@
 <p>Some details of the cx_Freeze build follows:</p>
 <p>The <a class="reference external" href="https://pypi.org/project/cx-Freeze/">cx_Freeze</a> utility is similar to <a class="reference external" href="https://www.py2exe.org/">py2exe</a>, but can build both Linux and Windows executables. To build the executable from the Python script using cx_Freeze, build options can be entered in a setup.py script, a basic one being:</p>
 <div class="highlight"><pre><span></span><span class="c1">#setup.py</span>
-<span class="kn">from</span> <span class="nn">cx_Freeze</span> <span class="kn">import</span> <span class="n">setup</span><span class="p">,</span> <span class="n">Executable</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cx_Freeze</span><span class="w"> </span><span class="kn">import</span> <span class="n">setup</span><span class="p">,</span> <span class="n">Executable</span>
 <span class="n">setup</span><span class="p">(</span><span class="n">name</span> <span class="o">=</span> <span class="s2">&quot;Microbe&quot;</span><span class="p">,</span>
     <span class="n">version</span> <span class="o">=</span> <span class="s2">&quot;1.21&quot;</span><span class="p">,</span>
     <span class="n">description</span> <span class="o">=</span> <span class="s2">&quot;Microbial Simulation&quot;</span><span class="p">,</span>
@@ -159,8 +159,8 @@ pygame.error:<span class="w"> </span>File<span class="w"> </span>is<span class="
 <p>This concerned the inability to find Pygame dependencies, libjpeg.so.62/libpng12.so.0, due to discrepancies with names between Ubuntu and Arch Linux. I decided to include these in the build using the buildOptions includeDependencies. This can be seen below in the final setup.py used for the cx_Freeze build. I used this to build in Linux and Windows. However, upon exit of the program in Windows, there was an error that the program 'encountered a problem and needs to be close - ModName: python25.dll', and I found that the build did not like the code 'sys.exit', fixed by changing the program to exit by main loop termination. One final note, for some of my other programs such as <a class="reference external" href="https://gatc.ca/projects/biomorph-entity/">Biomorph Entity</a> that do not import NumPy, NumPy is still packaged in the build. I believe this is because Pygame is dependent on NumPy for its surfarray module. Since I do not use this module in those programs, I was able to cx_Freeze build with the buildOptions 'excludes = [&quot;numpy&quot;]', and possibly excludes of other unnecessary Python modules can make a lighter executable.</p>
 <p>The executables for the Microbe program was built on both Linux and Windows with cx_Freeze by issuing the command 'python setup.py build' from the program folder with the following setup.py:</p>
 <div class="highlight"><pre><span></span><span class="c1">#setup.py:</span>
-<span class="kn">from</span> <span class="nn">cx_Freeze</span> <span class="kn">import</span> <span class="n">setup</span><span class="p">,</span> <span class="n">Executable</span>
-<span class="kn">import</span> <span class="nn">sys</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">cx_Freeze</span><span class="w"> </span><span class="kn">import</span> <span class="n">setup</span><span class="p">,</span> <span class="n">Executable</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
 <span class="k">if</span> <span class="n">sys</span><span class="o">.</span><span class="n">platform</span> <span class="o">==</span> <span class="s2">&quot;win32&quot;</span><span class="p">:</span>
     <span class="n">base</span> <span class="o">=</span> <span class="s2">&quot;Win32GUI&quot;</span>
     <span class="n">includeDependencies</span> <span class="o">=</span> <span class="p">[]</span>

@@ -127,23 +127,23 @@
 <p>The Interphase module was developed to add interface panel functionality to my programs, started initially as the interface for my <a class="reference external" href="https://gatc.ca/projects/microbe/">Microbe</a> program, and expanded with the aim to facilitate coding a simple GUI interface to any Pygame application. To those who may have need for interface panel functionality, I will briefly describe some of the workings of the Interphase module deriving the example from one of the applications in Interphase Pack, Serpent Duel.</p>
 <p>The Interphase module was used to design an interface panel for Serpent Duel, which has controls for serpent movement and program configuration. I briefly describe some of the functionality of the Interphase module, more detailed information can be found in the Interphase module <a class="reference external" href="/projects/interphase/doc">documentation</a>.</p>
 <p>To use the Interphase module, the program requires the following basic code:</p>
-<div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">interphase</span>
+<div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">interphase</span>
 
-<span class="k">class</span> <span class="nc">Interface</span><span class="p">(</span><span class="n">interphase</span><span class="o">.</span><span class="n">Interface</span><span class="p">):</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Interface</span><span class="p">(</span><span class="n">interphase</span><span class="o">.</span><span class="n">Interface</span><span class="p">):</span>
 
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="n">interphase</span><span class="o">.</span><span class="n">Interface</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">**</span><span class="n">parameters</span><span class="p">)</span>
 
-    <span class="k">def</span> <span class="nf">add_controls</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">add_controls</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="o">**</span><span class="n">parameters</span><span class="p">)</span>
 
-    <span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="n">interphase</span><span class="o">.</span><span class="n">Interface</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
         <span class="n">state</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_state</span><span class="p">()</span>
 </pre></div>
 <p>The script does an import of the Interphase module, which imports interphase.py that should be in the same folder or on the system path. The interface functionality is embedded in the Interphase Interface Class Object (interphase.Interface), which inherits from pygame.sprite.Sprite class. The best means to use the Interphase module is to create a class object for the interface panel that is a subclass of interphase.Interface that has the overriding methods __init__(), add_controls(), and update().</p>
 <p>Within __init__(), the superclass interphase.Interface.__init__() is called to initiate the interface panel, and takes many optional keyword parameters that describes the specifics of the panel, such as position and size. For example:</p>
-<div class="highlight"><pre><span></span><span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
     <span class="n">interphase</span><span class="o">.</span><span class="n">Interface</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span>
         <span class="n">position</span> <span class="o">=</span> <span class="p">(</span><span class="mi">250</span><span class="p">,</span><span class="mi">452</span><span class="p">),</span>
         <span class="n">color</span> <span class="o">=</span> <span class="p">(</span><span class="mi">43</span><span class="p">,</span><span class="mi">50</span><span class="p">,</span><span class="mi">58</span><span class="p">),</span>
@@ -153,7 +153,7 @@
         <span class="n">control_image</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;control.png&#39;</span><span class="p">]</span> <span class="p">)</span>
 </pre></div>
 <p>The add_controls() method is called upon interface initiation, and used to code the interface controls. Each control object is added with an add() method that has multiple keyword parameters that describe the specifics of the control. For example, the serpent directional controls are specified with:</p>
-<div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">add_controls</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">add_controls</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
     <span class="n">ctr</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;U&#39;</span><span class="p">,(</span><span class="mi">175</span><span class="p">,</span><span class="mi">25</span><span class="p">),</span><span class="s1">&#39;^&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;D&#39;</span><span class="p">,(</span><span class="mi">175</span><span class="p">,</span><span class="mi">75</span><span class="p">),</span><span class="s1">&#39;v&#39;</span><span class="p">),</span>
     <span class="p">(</span><span class="s1">&#39;L&#39;</span><span class="p">,(</span><span class="mi">150</span><span class="p">,</span><span class="mi">50</span><span class="p">),</span><span class="s1">&#39;&lt;&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;R&#39;</span><span class="p">,(</span><span class="mi">200</span><span class="p">,</span><span class="mi">50</span><span class="p">),</span><span class="s1">&#39;&gt;&#39;</span><span class="p">)</span>
     <span class="k">for</span> <span class="n">ident</span><span class="p">,</span> <span class="n">pos</span><span class="p">,</span> <span class="n">ctrl</span> <span class="ow">in</span> <span class="n">ctr</span><span class="p">:</span>
@@ -166,7 +166,7 @@
             <span class="n">control_response</span> <span class="o">=</span> <span class="mi">0</span> <span class="p">)</span>
 </pre></div>
 <p>In the interface subclass update() method, call the superclass interphase.Interface.update(). Interaction with the interface is done through numerous interface methods such as get_state(), get_control(), and get_value(). The get_state() method retrieves the InterfaceState object, which carries the state of the interface such as control pressed and control value. The attribute state.control specifies the identity of control currently pressed, and the following code shows testing using state object and linking to a program method that controls serpent movement:</p>
-<div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">update</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
     <span class="n">interphase</span><span class="o">.</span><span class="n">Interface</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>
     <span class="n">state</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">get_state</span><span class="p">()</span>
     <span class="k">if</span> <span class="n">state</span><span class="o">.</span><span class="n">control</span><span class="p">:</span>

@@ -160,13 +160,13 @@ pip<span class="w"> </span>install<span class="w"> </span>transcrypt
 </pre></div>
 <p>The script can be developed under Python/Pygame. Once the script is working properly, some code changes are necessary to function with Pyjsdl. Pyjsdl has a substantial portion of Pygame functionality using a similar <a class="reference external" href="/projects/pyjsdl-ts/doc">API</a>. If you prefer to continue with desktop execution, the code can be tested with <a class="reference external" href="https://gatc.ca/projects/pyj2d/">PyJ2D</a> that is the original library from which Pyjsdl was ported and has similar functionality. The Drawing Pad was initially developed with Python/Pygame and checked with Jython/PyJ2D.</p>
 <p>Code changes are necessary due to functionality differences in either Pyjsdl, Transcrypt, or the web browser. Much of this content applies to conventional JavaScript applications, which is the goal even though we program with Python and Pyjsdl. To expose Pyjsdl API to the script, the library is imported:</p>
-<div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">pyjsdl</span>
+<div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pyjsdl</span>
 </pre></div>
 <p>The design intention of Pyjsdl was the replacement of Pygame functionality in the web browser so to permit Python/Pygame programs to be deployed online. Such an import would not permit the program to be developed and run under Pygame. Due to similarity of the API of Pygame and Pyjsdl, to allow the program to interoperate between the two environments the usual mechanism is to rebind the imports with a common name, thereby maintain functionality of the API statements. With this goal, the import statement that rebinds Pygame, for instance 'pg' that is usual for Pygame programs would be:</p>
-<div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">pygame</span> <span class="k">as</span> <span class="nn">pg</span>
+<div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pygame</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pg</span>
 </pre></div>
 <p>should be changed to import Pyjsdl to replace Pygame by rebinding to the common name:</p>
-<div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">pyjsdl</span> <span class="k">as</span> <span class="nn">pg</span>
+<div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pyjsdl</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pg</span>
 </pre></div>
 <p>The Draw Pad script is coded to permit it to execute either on the desktop or in the web browser. To do so, it uses conditional import statements that will import the correct library under various environments. In this manner it not only opens up the possibility of online deployment but maintains its ability to be developed and executed on the desktop.</p>
 <p>The other crucial change is the script's main loop. Since the JavaScript environment of web browsers are single threaded, any loop of long duration will freeze the app. Typically, JavaScript programs use callback functions for iteration. Since Python code does not wait at a particular statement, code changes are necessary. The crucial concern is the main program loop that iterates the execution of the app frames, for instance:</p>
@@ -182,20 +182,20 @@ pip<span class="w"> </span>install<span class="w"> </span>transcrypt
 </pre></div>
 <p>The statement's second argument is a list of images to preload. With this accomplished, subsequent 'image.load' methods in the script will retrieve the image resident in memory. Pyjsdl requires the display to be initiated prior to preloading images, which probably should be revised. Therefore call 'display.set_mode' method prior to running the 'pyjsdl.setup' requiring image preloading. To pass variables to callback functions use global variables, for instance, the 'display' variable returned from 'display.set_mode' should be set as 'global display' in the function and there should be 'display=None' in the global scope.</p>
 <p>Another option for the 'pyjsdl.setup' statement is that it can be chained and passed new callback functions. It may be appropriate to use the 'pyjsdl.set_callback' if just changing callback. Passing new callbacks will change the callback hooked into the web browser iteration. For instance:</p>
-<div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">run</span><span class="p">():</span>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">():</span>
     <span class="n">prg</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
 
-<span class="k">def</span> <span class="nf">pre_run</span><span class="p">():</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">pre_run</span><span class="p">():</span>
     <span class="n">pyjsdl</span><span class="o">.</span><span class="n">setup</span><span class="p">(</span><span class="n">run</span><span class="p">)</span>
     <span class="n">pyjsdl</span><span class="o">.</span><span class="n">setup</span><span class="p">(</span><span class="n">pre_run</span><span class="p">)</span>
 </pre></div>
 <p>An alternative option for 'pyjsdl.setup' to avoid use of global variables is to pass an object with a 'run' method as done with Draw Pad, the 'run' method will be used as the callback. For instance:</p>
-<div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">App</span><span class="p">:</span>
+<div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">App</span><span class="p">:</span>
 
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="k">pass</span>
 
-    <span class="k">def</span> <span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">run</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="n">prg</span><span class="o">.</span><span class="n">update</span><span class="p">()</span>
         <span class="n">app</span> <span class="o">=</span> <span class="n">App</span><span class="p">()</span>
         <span class="n">pyjsdl</span><span class="o">.</span><span class="n">setup</span><span class="p">(</span><span class="n">app</span><span class="p">)</span>
