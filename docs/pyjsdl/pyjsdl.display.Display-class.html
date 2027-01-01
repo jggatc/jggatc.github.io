@@ -63,30 +63,7 @@ object --+
 </pre>
 
 <hr />
-<p><strong>pyjsdl.display</strong></p>
-<ul class="rst-simple">
-<li>pyjsdl.display.init</li>
-<li>pyjsdl.display.set_mode</li>
-<li>pyjsdl.display.setup</li>
-<li>pyjsdl.display.setup_images</li>
-<li>pyjsdl.display.textbox_init</li>
-<li>pyjsdl.display.is_canvas</li>
-<li>pyjsdl.display.get_surface</li>
-<li>pyjsdl.display.get_canvas</li>
-<li>pyjsdl.display.get_panel</li>
-<li>pyjsdl.display.get_vpanel</li>
-<li>pyjsdl.display.getAbsoluteLeft</li>
-<li>pyjsdl.display.getAbsoluteTop</li>
-<li>pyjsdl.display.getScrollLeft</li>
-<li>pyjsdl.display.getScrollTop</li>
-<li>pyjsdl.display.quit</li>
-<li>pyjsdl.display.get_init</li>
-<li>pyjsdl.display.get_active</li>
-<li>pyjsdl.display.set_caption</li>
-<li>pyjsdl.display.get_caption</li>
-<li>pyjsdl.display.flip</li>
-<li>pyjsdl.display.update</li>
-</ul>
+Display object.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -120,7 +97,7 @@ object --+
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a name="init"></a><span class="summary-sig-name">init</span>(<span class="summary-sig-arg">self</span>)</span><br />
-      Initialize display.</td>
+      Initialize display module.</td>
           <td align="right" valign="top">
             
             
@@ -136,14 +113,12 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_mode"></a><span class="summary-sig-name">set_mode</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#set_mode" class="summary-sig-name">set_mode</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">size</span>,
-        <span class="summary-sig-arg">buffered</span>=<span class="summary-sig-default">True</span>,
+        <span class="summary-sig-arg">flags</span>=<span class="summary-sig-default">None</span>,
         <span class="summary-sig-arg">*args</span>,
         <span class="summary-sig-arg">**kwargs</span>)</span><br />
-      Setup the display Surface.
-Argument include size (x,y) of surface and optional buffered surface.
-Return a reference to the display Surface.</td>
+      Setup the display Surface.</td>
           <td align="right" valign="top">
             
             
@@ -159,13 +134,10 @@ Return a reference to the display Surface.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="setup"></a><span class="summary-sig-name">setup</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#setup" class="summary-sig-name">setup</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">callback</span>,
         <span class="summary-sig-arg">images</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Initialize Canvas for script execution.
-Argument include callback function to run and optional images list to preload.
-Callback function can also be an object with a run method to call.
-The images can be image URL, or file-like object or base64 data in format (name.ext,data).</td>
+      Initialize Canvas for script execution.</td>
           <td align="right" valign="top">
             
             
@@ -181,11 +153,9 @@ The images can be image URL, or file-like object or base64 data in format (name.
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_callback"></a><span class="summary-sig-name">set_callback</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#set_callback" class="summary-sig-name">set_callback</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">callback</span>)</span><br />
-      Set Canvas callback function.
-Argument callback function to run.
-Callback function can also be an object with a run method to call.</td>
+      Set Canvas callback function.</td>
           <td align="right" valign="top">
             
             
@@ -201,11 +171,9 @@ Callback function can also be an object with a run method to call.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="setup_images"></a><span class="summary-sig-name">setup_images</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#setup_images" class="summary-sig-name">setup_images</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">images</span>)</span><br />
-      Add images to image preload list.
-The argument is an image or list of images representing an image URL, or file-like object or base64 data in format (name.ext,data).
-Image preloading occurs at display.setup call.</td>
+      Add images to image preload list.</td>
           <td align="right" valign="top">
             
             
@@ -221,25 +189,8 @@ Image preloading occurs at display.setup call.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="textbox_init"></a><span class="summary-sig-name">textbox_init</span>(<span class="summary-sig-arg">self</span>)</span><br />
-      Initiate textbox functionality and creates instances of pyjsdl.display.textbox and pyjsdl.display.textarea placed in lower VerticalPanel.</td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="is_canvas"></a><span class="summary-sig-name">is_canvas</span>(<span class="summary-sig-arg">self</span>)</span><br />
-      Check whether browser has HTML5 Canvas.</td>
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#textbox_init" class="summary-sig-name">textbox_init</a>(<span class="summary-sig-arg">self</span>)</span><br />
+      Initiate textbox functionality.</td>
           <td align="right" valign="top">
             
             
@@ -308,6 +259,25 @@ Image preloading occurs at display.setup call.</td>
         <tr>
           <td><span class="summary-sig"><a name="get_vpanel"></a><span class="summary-sig-name">get_vpanel</span>(<span class="summary-sig-arg">self</span>)</span><br />
       Return VerticalPanel positioned under Panel holding Canvas.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#resize" class="summary-sig-name">resize</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">width</span>,
+        <span class="summary-sig-arg">height</span>)</span><br />
+      Resize canvas display.</td>
           <td align="right" valign="top">
             
             
@@ -442,10 +412,27 @@ Image preloading occurs at display.setup call.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_caption"></a><span class="summary-sig-name">set_caption</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#set_icon" class="summary-sig-name">set_icon</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">icon</span>)</span><br />
+      Set page icon.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#set_caption" class="summary-sig-name">set_caption</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">text</span>)</span><br />
-      Set Canvas element id.
-Argument is the id text.</td>
+      Set Canvas element id.</td>
           <td align="right" valign="top">
             
             
@@ -495,10 +482,9 @@ Argument is the id text.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="update"></a><span class="summary-sig-name">update</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.display.Display-class.html#update" class="summary-sig-name">update</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">rect_list</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Repaint display.
-Optional rect or rect list to specify regions to repaint.</td>
+      Repaint display.</td>
           <td align="right" valign="top">
             
             
@@ -576,6 +562,205 @@ Optional rect or rect list to specify regions to repaint.</td>
   </dl>
 </td></tr></table>
 </div>
+<a name="set_mode"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_mode</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">size</span>,
+        <span class="sig-arg">flags</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">*args</span>,
+        <span class="sig-arg">**kwargs</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Setup the display Surface.</p>
+<p>Argument size (width, height) of surface.
+Return a reference to the display Surface.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="setup"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">setup</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">callback</span>,
+        <span class="sig-arg">images</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Initialize Canvas for script execution.</p>
+<p>Argument include callback function to run and optional images list to preload.
+Callback function can also be an object with a run method to call.
+The images can be image URL, or base64 data in format (name.ext,data).</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_callback"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_callback</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">callback</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set Canvas callback function.</p>
+<p>Argument callback function to run.
+Callback function can also be an object with a run method to call.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="setup_images"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">setup_images</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">images</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Add images to image preload list.</p>
+<p>The argument is an image or list of images representing an image URL, or base64 data in format (name.ext,data).
+Image preloading occurs at display.setup call.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="textbox_init"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">textbox_init</span>(<span class="sig-arg">self</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Initiate textbox functionality.</p>
+<p>Creates instances of display.textbox and display.textarea in lower VerticalPanel.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="resize"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">resize</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">width</span>,
+        <span class="sig-arg">height</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Resize canvas display.</p>
+<p>Arguments width and height of display.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_icon"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_icon</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">icon</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set page icon.</p>
+<p>Argument is the icon image URL or relative path.
+Icon can be a surface including images that were preloaded.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_caption"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_caption</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">text</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set Canvas element id.</p>
+<p>Argument is the id text.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="update"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">update</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">rect_list</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Repaint display.</p>
+<p>Optional rect or rect list to specify regions to repaint.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
 <br />
 <!-- ==================== NAVIGATION BAR ==================== -->
 <table class="navbar" border="0" width="100%" cellpadding="0"
@@ -608,7 +793,7 @@ Optional rect or rect list to specify regions to repaint.</td>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:45 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:11:23 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

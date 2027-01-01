@@ -63,10 +63,10 @@ object --+
 </pre>
 
 <hr />
-TypedArray is the base class that wraps the JavaScript TypedArray objects.
-The derived objects provides an interface to the JavaScript array objects.
+<p>TypedArray is the base class that wraps the JavaScript TypedArray objects.</p>
+<p>The derived objects provides an interface to the JavaScript array objects.
 Typedarray implemented: Uint8ClampedArray, Uint8Array, Uint16Array, Uint32Array, Int8Array, Int16Array, Int32Array, Float32Array, Float64Array.
-The module contains an Ndarray class to instantiate N-dimensional arrays, ImageData and ImageMatrix classes that provide an interface to canvas ImageData, and BitSet classes that implement a bit array.
+The module contains an Ndarray class to instantiate N-dimensional arrays, ImageData and ImageMatrix classes that provide an interface to canvas ImageData, and BitSet classes that implement a bit array.</p>
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -87,7 +87,7 @@ The module contains an Ndarray class to instantiate N-dimensional arrays, ImageD
         <span class="summary-sig-arg">offset</span>=<span class="summary-sig-default">None</span>,
         <span class="summary-sig-arg">length</span>=<span class="summary-sig-default">None</span>,
         <span class="summary-sig-arg">typedarray</span>=<span class="summary-sig-default">None</span>)</span><br />
-      The TypedArray object is instantiated with either the array size, an array of TypedArray or Python type, or an existing ArrayBuffer to view, which creates a new TypedArray of size and included data as the specified type. Optional arguments include offset index at which ArrayBuffer data is inserted and length of an ArrayBuffer.</td>
+      Initialize TypedArray object.</td>
           <td align="right" valign="top">
             
             
@@ -260,10 +260,10 @@ The module contains an Ndarray class to instantiate N-dimensional arrays, ImageD
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set"></a><span class="summary-sig-name">set</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.TypedArray-class.html#set" class="summary-sig-name">set</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">data</span>,
         <span class="summary-sig-arg">offset</span>=<span class="summary-sig-default">0</span>)</span><br />
-      Set data to the array. Arguments: data is a list of either the TypedArray or Python type, offset is the start index where data will be set (defaults to 0).</td>
+      Set data to the array.</td>
           <td align="right" valign="top">
             
             
@@ -279,10 +279,10 @@ The module contains an Ndarray class to instantiate N-dimensional arrays, ImageD
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="subarray"></a><span class="summary-sig-name">subarray</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.TypedArray-class.html#subarray" class="summary-sig-name">subarray</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">begin</span>=<span class="summary-sig-default">0</span>,
         <span class="summary-sig-arg">end</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Retrieve a subarray of the array. The subarray is a is a view of the derived array. Optional arguments begin and end (default to begin/end of the array) are the index spanning the subarray.</td>
+      Retrieve a subarray of the array.</td>
           <td align="right" valign="top">
             
             
@@ -474,7 +474,8 @@ The module contains an Ndarray class to instantiate N-dimensional arrays, ImageD
     </td>
   </tr></table>
   
-  The TypedArray object is instantiated with either the array size, an array of TypedArray or Python type, or an existing ArrayBuffer to view, which creates a new TypedArray of size and included data as the specified type. Optional arguments include offset index at which ArrayBuffer data is inserted and length of an ArrayBuffer.
+  <p>Initialize TypedArray object.</p>
+<p>The TypedArray object is instantiated with either the array size, an array of TypedArray or Python type, or an existing ArrayBuffer to view, which creates a new TypedArray of size and included data as the specified type. Optional arguments include offset index at which ArrayBuffer data is inserted and length of an ArrayBuffer.</p>
   <dl class="fields">
     <dt>Overrides:
         object.__init__
@@ -503,6 +504,50 @@ The module contains an Ndarray class to instantiate N-dimensional arrays, ImageD
         object.__str__
         <dd><em class="note">(inherited documentation)</em></dd>
     </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="set"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">data</span>,
+        <span class="sig-arg">offset</span>=<span class="sig-default">0</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set data to the array.</p>
+<p>Arguments: data is a list of either the TypedArray or Python type, offset is the start index where data will be set (defaults to 0).</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="subarray"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">subarray</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">begin</span>=<span class="sig-default">0</span>,
+        <span class="sig-arg">end</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Retrieve a subarray of the array.</p>
+<p>The subarray is a is a view of the derived array. Optional arguments begin and end (default to begin/end of the array) are the index spanning the subarray.</p>
+  <dl class="fields">
   </dl>
 </td></tr></table>
 </div>
@@ -538,7 +583,7 @@ The module contains an Ndarray class to instantiate N-dimensional arrays, ImageD
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:46 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:11:23 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

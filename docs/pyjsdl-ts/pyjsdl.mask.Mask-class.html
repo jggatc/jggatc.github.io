@@ -57,25 +57,7 @@
 </table>
 <!-- ==================== CLASS DESCRIPTION ==================== -->
 <h1 class="epydoc">Class Mask</h1><p class="nomargin-top"></p>
-<pre class="base-tree">
-object --+
-         |
-        <strong class="uidshort">Mask</strong>
-</pre>
-
-<hr />
-<p><strong>pyjsdl.mask.Mask</strong></p>
-<ul class="rst-simple">
-<li>Mask.get_size</li>
-<li>Mask.get_at</li>
-<li>Mask.set_at</li>
-<li>Mask.fill</li>
-<li>Mask.clear</li>
-<li>Mask.invert</li>
-<li>Mask.count</li>
-<li>Mask.overlap</li>
-<li>Mask.toString</li>
-</ul>
+Mask object.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -93,9 +75,7 @@ object --+
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.mask.Mask-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">size</span>)</span><br />
-      Return a Mask object.
-The size argument is (width, height) of the mask.
-The mask is represented by a list of Bitset.</td>
+      Initialize Mask object.</td>
           <td align="right" valign="top">
             
             
@@ -111,8 +91,7 @@ The mask is represented by a list of Bitset.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.mask.Mask-class.html#__str__" class="summary-sig-name">__str__</a>(<span class="summary-sig-arg">self</span>)</span><br />
-      str(x)</td>
+          <td><span class="summary-sig"><a name="__str__"></a><span class="summary-sig-name">__str__</span>(<span class="summary-sig-arg">self</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -128,8 +107,7 @@ The mask is represented by a list of Bitset.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.mask.Mask-class.html#__repr__" class="summary-sig-name">__repr__</a>(<span class="summary-sig-arg">self</span>)</span><br />
-      repr(x)</td>
+          <td><span class="summary-sig"><a name="__repr__"></a><span class="summary-sig-name">__repr__</span>(<span class="summary-sig-arg">self</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -180,11 +158,10 @@ The mask is represented by a list of Bitset.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_at"></a><span class="summary-sig-name">set_at</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.mask.Mask-class.html#set_at" class="summary-sig-name">set_at</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">pos</span>,
         <span class="summary-sig-arg">value</span>=<span class="summary-sig-default">1</span>)</span><br />
-      Set bit for given pos.
-Optional value to set bit, eith 1 or 0, defaults to 1.</td>
+      Set bit for given pos.</td>
           <td align="right" valign="top">
             
             
@@ -287,10 +264,12 @@ Optional value to set bit, eith 1 or 0, defaults to 1.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="toString"></a><span class="summary-sig-name">toString</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">bit</span>=<span class="summary-sig-default">('1','0')</span>)</span><br />
-      Return string representation of mask.
-Optional bit argument specify bit character.</td>
+          <td><span class="summary-sig"><a href="pyjsdl.mask.Mask-class.html#to_surface" class="summary-sig-name">to_surface</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">surface</span>=<span class="summary-sig-default">None</span>,
+        <span class="summary-sig-arg">setcolor</span>=<span class="summary-sig-default">(255,255,255,255)</span>,
+        <span class="summary-sig-arg">unsetcolor</span>=<span class="summary-sig-default">(0,0,0,255)</span>,
+        <span class="summary-sig-arg">dest</span>=<span class="summary-sig-default">(0,0)</span>)</span><br />
+      Draw mask on surface.</td>
           <td align="right" valign="top">
             
             
@@ -300,36 +279,22 @@ Optional bit argument specify bit character.</td>
       
     </td>
   </tr>
-  <tr>
-    <td colspan="2" class="summary">
-    <p class="indent-wrapped-lines"><b>Inherited from <code>object</code></b>:
-      <code>__delattr__</code>,
-      <code>__format__</code>,
-      <code>__getattribute__</code>,
-      <code>__hash__</code>,
-      <code>__new__</code>,
-      <code>__reduce__</code>,
-      <code>__reduce_ex__</code>,
-      <code>__setattr__</code>,
-      <code>__sizeof__</code>,
-      <code>__subclasshook__</code>
-      </p>
-    </td>
-  </tr>
-</table>
-<!-- ==================== PROPERTIES ==================== -->
-<a name="section-Properties"></a>
-<table class="summary" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr bgcolor="#70b0f0" class="table-header">
-  <td align="left" colspan="2" class="table-header">
-    <span class="table-header">Properties</span></td>
-</tr>
-  <tr>
-    <td colspan="2" class="summary">
-    <p class="indent-wrapped-lines"><b>Inherited from <code>object</code></b>:
-      <code>__class__</code>
-      </p>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pyjsdl.mask.Mask-class.html#toString" class="summary-sig-name">toString</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">bit</span>=<span class="summary-sig-default">('1','0')</span>)</span><br />
+      Return string representation of mask.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
     </td>
   </tr>
 </table>
@@ -358,61 +323,82 @@ Optional bit argument specify bit character.</td>
     </td>
   </tr></table>
   
-  Return a Mask object.
-The size argument is (width, height) of the mask.
-The mask is represented by a list of Bitset.
+  <p>Initialize Mask object.</p>
+<p>The size argument is (width, height) of the mask.
+The mask is represented by a list of Bitset.</p>
   <dl class="fields">
-    <dt>Overrides:
-        object.__init__
-    </dt>
   </dl>
 </td></tr></table>
 </div>
-<a name="__str__"></a>
+<a name="set_at"></a>
 <div>
 <table class="details" border="1" cellpadding="3"
        cellspacing="0" width="100%" bgcolor="white">
 <tr><td>
   <table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">__str__</span>(<span class="sig-arg">self</span>)</span>
-    <br /><em class="fname">(Informal representation operator)</em>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_at</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">pos</span>,
+        <span class="sig-arg">value</span>=<span class="sig-default">1</span>)</span>
   </h3>
   </td><td align="right" valign="top"
     >&nbsp;
     </td>
   </tr></table>
   
-  str(x)
+  <p>Set bit for given pos.</p>
+<p>Optional value to set bit, either 1 or 0, defaults to 1.</p>
   <dl class="fields">
-    <dt>Overrides:
-        object.__str__
-        <dd><em class="note">(inherited documentation)</em></dd>
-    </dt>
   </dl>
 </td></tr></table>
 </div>
-<a name="__repr__"></a>
+<a name="to_surface"></a>
 <div>
 <table class="details" border="1" cellpadding="3"
        cellspacing="0" width="100%" bgcolor="white">
 <tr><td>
   <table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">__repr__</span>(<span class="sig-arg">self</span>)</span>
-    <br /><em class="fname">(Representation operator)</em>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">to_surface</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">surface</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">setcolor</span>=<span class="sig-default">(255,255,255,255)</span>,
+        <span class="sig-arg">unsetcolor</span>=<span class="sig-default">(0,0,0,255)</span>,
+        <span class="sig-arg">dest</span>=<span class="sig-default">(0,0)</span>)</span>
   </h3>
   </td><td align="right" valign="top"
     >&nbsp;
     </td>
   </tr></table>
   
-  repr(x)
+  <p>Draw mask on surface.</p>
+<p>Optional surface argument to draw on an existing surface, default
+to create a new surface of mask size. Optional setcolor/unsetcolor
+arguments to color set/unset bit pixels, a None color to leave
+associated surface pixels unmodified. Optional dest argument to set
+(x, y) or Rect position on surface of mask topleft.
+Return Surface with mask drawn.</p>
   <dl class="fields">
-    <dt>Overrides:
-        object.__repr__
-        <dd><em class="note">(inherited documentation)</em></dd>
-    </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="toString"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">toString</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">bit</span>=<span class="sig-default">('1','0')</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return string representation of mask.</p>
+<p>Optional bit argument specify bit character.</p>
+  <dl class="fields">
   </dl>
 </td></tr></table>
 </div>
@@ -448,7 +434,7 @@ The mask is represented by a list of Bitset.
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:57 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:22:03 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

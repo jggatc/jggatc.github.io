@@ -55,6 +55,9 @@
 </table>
 <!-- ==================== MODULE DESCRIPTION ==================== -->
 <h1 class="epydoc">Module constants</h1><p class="nomargin-top"></p>
+<p><strong>Constants</strong></p>
+<p>Constants are defined as in Pygame/SDL and JavaScript events. Examine constants.py for information on the constants. The constant variables are imported into the Pyjsdl module namespace.</p>
+
 <!-- ==================== VARIABLES ==================== -->
 <a name="section-Variables"></a>
 <table class="summary" border="1" cellpadding="3"
@@ -1166,6 +1169,13 @@
     <td width="15%" align="right" valign="top" class="summary">
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
+        <a name="MOUSEWHEEL"></a><span class="summary-name">MOUSEWHEEL</span> = <code title="7">7</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
         <a name="KEYDOWN"></a><span class="summary-name">KEYDOWN</span> = <code title="2">2</code>
     </td>
   </tr>
@@ -1180,7 +1190,84 @@
     <td width="15%" align="right" valign="top" class="summary">
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
-        <a name="ACTIVEEVENT"></a><span class="summary-name">ACTIVEEVENT</span> = <code title="1">1</code>
+        <a name="BUTTON_LEFT"></a><span class="summary-name">BUTTON_LEFT</span> = <code title="1">1</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BUTTON_MIDDLE"></a><span class="summary-name">BUTTON_MIDDLE</span> = <code title="2">2</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BUTTON_RIGHT"></a><span class="summary-name">BUTTON_RIGHT</span> = <code title="3">3</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BUTTON_WHEELUP"></a><span class="summary-name">BUTTON_WHEELUP</span> = <code title="4">4</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BUTTON_WHEELDOWN"></a><span class="summary-name">BUTTON_WHEELDOWN</span> = <code title="5">5</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="ACTIVEEVENT"></a><span class="summary-name">ACTIVEEVENT</span> = <code title="32768">32768</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="APPFOCUSMOUSE"></a><span class="summary-name">APPFOCUSMOUSE</span> = <code title="0">0</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="APPMOUSEFOCUS"></a><span class="summary-name">APPMOUSEFOCUS</span> = <code title="0">0</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="APPINPUTFOCUS"></a><span class="summary-name">APPINPUTFOCUS</span> = <code title="1">1</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="APPACTIVE"></a><span class="summary-name">APPACTIVE</span> = <code title="2">2</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="WINDOWENTER"></a><span class="summary-name">WINDOWENTER</span> = <code title="32783">32783</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="WINDOWLEAVE"></a><span class="summary-name">WINDOWLEAVE</span> = <code title="32784">32784</code>
     </td>
   </tr>
 <tr>
@@ -1309,6 +1396,125 @@
         <a name="USEREVENT"></a><span class="summary-name">USEREVENT</span> = <code title="24">24</code>
     </td>
   </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_ADD"></a><span class="summary-name">BLEND_ADD</span> = <code title="0x1">0x1</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_SUB"></a><span class="summary-name">BLEND_SUB</span> = <code title="0x2">0x2</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_MULT"></a><span class="summary-name">BLEND_MULT</span> = <code title="0x3">0x3</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_MIN"></a><span class="summary-name">BLEND_MIN</span> = <code title="0x4">0x4</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_MAX"></a><span class="summary-name">BLEND_MAX</span> = <code title="0x5">0x5</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGBA_ADD"></a><span class="summary-name">BLEND_RGBA_ADD</span> = <code title="0x6">0x6</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGBA_SUB"></a><span class="summary-name">BLEND_RGBA_SUB</span> = <code title="0x7">0x7</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGBA_MULT"></a><span class="summary-name">BLEND_RGBA_MULT</span> = <code title="0x8">0x8</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGBA_MIN"></a><span class="summary-name">BLEND_RGBA_MIN</span> = <code title="0x9">0x9</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGBA_MAX"></a><span class="summary-name">BLEND_RGBA_MAX</span> = <code title="0x10">0x10</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGB_ADD"></a><span class="summary-name">BLEND_RGB_ADD</span> = <code title="0x1">0x1</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGB_SUB"></a><span class="summary-name">BLEND_RGB_SUB</span> = <code title="0x2">0x2</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGB_MULT"></a><span class="summary-name">BLEND_RGB_MULT</span> = <code title="0x3">0x3</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGB_MIN"></a><span class="summary-name">BLEND_RGB_MIN</span> = <code title="0x4">0x4</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_RGB_MAX"></a><span class="summary-name">BLEND_RGB_MAX</span> = <code title="0x5">0x5</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_PREMULTIPLIED"></a><span class="summary-name">BLEND_PREMULTIPLIED</span> = <code title="0x11">0x11</code>
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="BLEND_ALPHA_SDL2"></a><span class="summary-name">BLEND_ALPHA_SDL2</span> = <code title="0x12">0x12</code>
+    </td>
+  </tr>
 </table>
 <!-- ==================== NAVIGATION BAR ==================== -->
 <table class="navbar" border="0" width="100%" cellpadding="0"
@@ -1341,7 +1547,7 @@
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:57 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:22:03 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

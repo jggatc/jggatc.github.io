@@ -63,6 +63,8 @@ object --+
 </pre>
 
 <hr />
+Ndarray object.
+
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
 <table class="summary" border="1" cellpadding="3"
@@ -96,10 +98,8 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="getshape"></a><span class="summary-sig-name">getshape</span>(<span class="summary-sig-arg">self</span>)</span><br />
-      Return array shape.
-Ndarray.shape accessible with compilation in --strict mode,
-and with --enable-descriptor-proto option in --optimized mode.</td>
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#getshape" class="summary-sig-name">getshape</a>(<span class="summary-sig-arg">self</span>)</span><br />
+      Return array shape.</td>
           <td align="right" valign="top">
             
             
@@ -115,13 +115,9 @@ and with --enable-descriptor-proto option in --optimized mode.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="setshape"></a><span class="summary-sig-name">setshape</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#setshape" class="summary-sig-name">setshape</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">*dim</span>)</span><br />
-      Set shape of array.
-Argument is new shape.
-Raises TypeError if shape is not appropriate.
-Ndarray.shape accessible with compilation in --strict mode,
-and with --enable-descriptor-proto option in --optimized mode.</td>
+      Set shape of array.</td>
           <td align="right" valign="top">
             
             
@@ -917,16 +913,10 @@ and with --enable-descriptor-proto option in --optimized mode.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="op"></a><span class="summary-sig-name">op</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#op" class="summary-sig-name">op</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">operator</span>,
         <span class="summary-sig-arg">other</span>)</span><br />
-      Arithemtic operation across array elements.
-Arguments include operator and int/array.
-Operators: 'add', 'sub', 'mul', 'div', etc.
-Return array of the operation.
-Note: operator special methods not called in
-Pyjs --optimized mode unless build with
-the --enable-operator-funcs option.</td>
+      Arithemtic operation across array elements.</td>
           <td align="right" valign="top">
             
             
@@ -942,14 +932,10 @@ the --enable-operator-funcs option.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="cmp"></a><span class="summary-sig-name">cmp</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#cmp" class="summary-sig-name">cmp</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">operator</span>,
         <span class="summary-sig-arg">other</span>)</span><br />
-      Comparison operation across array elements.
-Arguments include operator and int/array.
-Operators: 'lt', 'le', 'eq', 'ne', 'gt', 'ge'.
-Return comparison array.
-Note: comparison special methods not called.</td>
+      Comparison operation across array elements.</td>
           <td align="right" valign="top">
             
             
@@ -965,11 +951,9 @@ Note: comparison special methods not called.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="matmul"></a><span class="summary-sig-name">matmul</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#matmul" class="summary-sig-name">matmul</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">other</span>)</span><br />
-      Matrix multiplication.
-Argument is an int or array.
-Return matrix multiplied array.</td>
+      Matrix multiplication.</td>
           <td align="right" valign="top">
             
             
@@ -985,11 +969,9 @@ Return matrix multiplied array.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="reshape"></a><span class="summary-sig-name">reshape</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#reshape" class="summary-sig-name">reshape</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">dim</span>)</span><br />
-      Return view of array with new shape.
-Argument is new shape.
-Raises TypeError if shape is not appropriate.</td>
+      Return view of array with new shape.</td>
           <td align="right" valign="top">
             
             
@@ -1005,10 +987,9 @@ Raises TypeError if shape is not appropriate.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set"></a><span class="summary-sig-name">set</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#set" class="summary-sig-name">set</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">data</span>)</span><br />
-      Set array elements.
-Data argument can be a 1d/2d array or number used to set Ndarray elements, data used repetitively if consists of fewer elements than Ndarray.</td>
+      Set array elements.</td>
           <td align="right" valign="top">
             
             
@@ -1076,10 +1057,9 @@ Data argument can be a 1d/2d array or number used to set Ndarray elements, data 
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="astype"></a><span class="summary-sig-name">astype</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#astype" class="summary-sig-name">astype</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">dtype</span>)</span><br />
-      Return copy of array.
-Argument dtype is TypedArray data type.</td>
+      Return copy of array.</td>
           <td align="right" valign="top">
             
             
@@ -1112,12 +1092,10 @@ Argument dtype is TypedArray data type.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="swapaxes"></a><span class="summary-sig-name">swapaxes</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.pyjsarray.Ndarray-class.html#swapaxes" class="summary-sig-name">swapaxes</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">axis1</span>,
         <span class="summary-sig-arg">axis2</span>)</span><br />
-      Swap axes of array.
-Arguments are the axis to swap.
-Return view of array with axes changed.</td>
+      Swap axes of array.</td>
           <td align="right" valign="top">
             
             
@@ -1239,6 +1217,7 @@ Return view of array with axes changed.</td>
   <pre class="literalblock">
 
 Generate an N-dimensional array of TypedArray data.
+
 Argument can be size (int or tuple) or data (list or TypedArray).
 Optional argument dtype specifies TypedArray data type:
         'uint8c'    Uint8ClampedArray
@@ -1256,6 +1235,51 @@ Optional argument dtype specifies TypedArray data type:
     <dt>Overrides:
         object.__init__
     </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="getshape"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">getshape</span>(<span class="sig-arg">self</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return array shape.</p>
+<p>Ndarray.shape accessible with compilation in --strict mode,
+and with --enable-descriptor-proto option in --optimized mode.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="setshape"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">setshape</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">*dim</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set shape of array.</p>
+<p>Argument is new shape.
+Raises TypeError if shape is not appropriate.
+Ndarray.shape accessible with compilation in --strict mode,
+and with --enable-descriptor-proto option in --optimized mode.</p>
+  <dl class="fields">
   </dl>
 </td></tr></table>
 </div>
@@ -1307,6 +1331,167 @@ Optional argument dtype specifies TypedArray data type:
   </dl>
 </td></tr></table>
 </div>
+<a name="op"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">op</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">operator</span>,
+        <span class="sig-arg">other</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Arithemtic operation across array elements.</p>
+<p>Arguments include operator and int/array.
+Operators: 'add', 'sub', 'mul', 'div', etc.
+Return array of the operation.
+Note: operator special methods not called in
+Pyjs --optimized mode unless build with
+the --enable-operator-funcs option.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="cmp"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">cmp</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">operator</span>,
+        <span class="sig-arg">other</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Comparison operation across array elements.</p>
+<p>Arguments include operator and int/array.
+Operators: 'lt', 'le', 'eq', 'ne', 'gt', 'ge'.
+Return comparison array.
+Note: comparison special methods not called.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="matmul"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">matmul</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">other</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Matrix multiplication.</p>
+<p>Argument is an int or array.
+Return matrix multiplied array.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="reshape"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">reshape</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">dim</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return view of array with new shape.</p>
+<p>Argument is new shape.
+Raises TypeError if shape is not appropriate.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">data</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set array elements.</p>
+<p>Data argument can be a 1d/2d array or number used to set Ndarray elements, data used repetitively if consists of fewer elements than Ndarray.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="astype"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">astype</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">dtype</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return copy of array.</p>
+<p>Argument dtype is TypedArray data type.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="swapaxes"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">swapaxes</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">axis1</span>,
+        <span class="sig-arg">axis2</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Swap axes of array.</p>
+<p>Arguments are the axis to swap.
+Return view of array with axes changed.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
 <br />
 <!-- ==================== NAVIGATION BAR ==================== -->
 <table class="navbar" border="0" width="100%" cellpadding="0"
@@ -1339,7 +1524,7 @@ Optional argument dtype specifies TypedArray data type:
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:46 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:11:23 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

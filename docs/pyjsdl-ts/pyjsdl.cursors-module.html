@@ -55,6 +55,9 @@
 </table>
 <!-- ==================== MODULE DESCRIPTION ==================== -->
 <h1 class="epydoc">Module cursors</h1><p class="nomargin-top"></p>
+<p><strong>Cursors module</strong></p>
+<p>The module provides access to mouse cursors.</p>
+
 <!-- ==================== FUNCTIONS ==================== -->
 <a name="section-Functions"></a>
 <table class="summary" border="1" cellpadding="3"
@@ -69,15 +72,11 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="compile"></a><span class="summary-sig-name">compile</span>(<span class="summary-sig-arg">strings</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.cursors-module.html#compile" class="summary-sig-name">compile</a>(<span class="summary-sig-arg">strings</span>,
         <span class="summary-sig-arg">black</span>=<span class="summary-sig-default">'X'</span>,
         <span class="summary-sig-arg">white</span>=<span class="summary-sig-default">'.'</span>,
         <span class="summary-sig-arg">xor</span>=<span class="summary-sig-default">'o'</span>)</span><br />
-      Compile binary data from cursor string.
-Arguments cursor string, and optional symbols representing colors.
-Data represents black and white pixels, xor color defaulting to black.
-Data should be a string list of width divisible by 8.
-Return cursor data and mask, can be used with mouse.set_cursor.</td>
+      Compile binary data from cursor string.</td>
           <td align="right" valign="top">
             
             
@@ -93,12 +92,10 @@ Return cursor data and mask, can be used with mouse.set_cursor.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="create_cursor"></a><span class="summary-sig-name">create_cursor</span>(<span class="summary-sig-arg">size</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.cursors-module.html#create_cursor" class="summary-sig-name">create_cursor</a>(<span class="summary-sig-arg">size</span>,
         <span class="summary-sig-arg">data</span>,
         <span class="summary-sig-arg">mask</span>)</span><br />
-      Create cursor image from binary data.
-Arguments cursor size and its binary data and mask.
-Return surface, can be used with mouse.set_cursor.</td>
+      Create cursor image from binary data.</td>
           <td align="right" valign="top">
             
             
@@ -170,6 +167,65 @@ Return surface, can be used with mouse.set_cursor.</td>
     </td>
   </tr>
 </table>
+<!-- ==================== FUNCTION DETAILS ==================== -->
+<a name="section-FunctionDetails"></a>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Function Details</span></td>
+</tr>
+</table>
+<a name="compile"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">compile</span>(<span class="sig-arg">strings</span>,
+        <span class="sig-arg">black</span>=<span class="sig-default">'X'</span>,
+        <span class="sig-arg">white</span>=<span class="sig-default">'.'</span>,
+        <span class="sig-arg">xor</span>=<span class="sig-default">'o'</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Compile binary data from cursor string.</p>
+<p>Arguments cursor string, and optional symbols representing colors.
+Data represents black and white pixels, xor color defaulting to black.
+Data should be a string list of width divisible by 8.
+Return cursor data and mask, can be used with mouse.set_cursor.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="create_cursor"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">create_cursor</span>(<span class="sig-arg">size</span>,
+        <span class="sig-arg">data</span>,
+        <span class="sig-arg">mask</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Create cursor image from binary data.</p>
+<p>Arguments cursor size and its binary data and mask.
+Return surface, can be used with mouse.set_cursor.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<br />
 <!-- ==================== NAVIGATION BAR ==================== -->
 <table class="navbar" border="0" width="100%" cellpadding="0"
        bgcolor="#a0c0ff" cellspacing="0">
@@ -201,7 +257,7 @@ Return surface, can be used with mouse.set_cursor.</td>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:57 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:22:03 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

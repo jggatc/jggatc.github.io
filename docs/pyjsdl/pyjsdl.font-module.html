@@ -55,6 +55,9 @@
 </table>
 <!-- ==================== MODULE DESCRIPTION ==================== -->
 <h1 class="epydoc">Module font</h1><p class="nomargin-top"></p>
+<p><strong>Font module</strong></p>
+<p>The module provides font access and rendering on a surface.</p>
+
 <!-- ==================== CLASSES ==================== -->
 <a name="section-Classes"></a>
 <table class="summary" border="1" cellpadding="3"
@@ -68,7 +71,7 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.font.Font-class.html" class="summary-name">Font</a><br />
-      <strong>pyjsdl.font.Font</strong>
+      Font object.
     </td>
   </tr>
 <tr>
@@ -76,7 +79,7 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.font.SysFont-class.html" class="summary-name">SysFont</a><br />
-      <strong>pyjsdl.font.SysFont</strong>
+      SysFont object.
     </td>
   </tr>
 </table>
@@ -94,8 +97,8 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.font-module.html#init" class="summary-sig-name">init</a>()</span><br />
-      <strong>pyjsdl.font.init</strong></td>
+          <td><span class="summary-sig"><a name="init"></a><span class="summary-sig-name">init</span>()</span><br />
+      Initialize font module.</td>
           <td align="right" valign="top">
             
             
@@ -111,8 +114,8 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.font-module.html#quit" class="summary-sig-name">quit</a>()</span><br />
-      <strong>pyjsdl.font.quit</strong></td>
+          <td><span class="summary-sig"><a name="quit"></a><span class="summary-sig-name">quit</span>()</span><br />
+      Unintialize font module.</td>
           <td align="right" valign="top">
             
             
@@ -128,8 +131,8 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.font-module.html#get_init" class="summary-sig-name">get_init</a>()</span><br />
-      <strong>pyjsdl.font.get_init</strong></td>
+          <td><span class="summary-sig"><a name="get_init"></a><span class="summary-sig-name">get_init</span>()</span><br />
+      Check if font module is initialized.</td>
           <td align="right" valign="top">
             
             
@@ -145,8 +148,8 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.font-module.html#get_default_font" class="summary-sig-name">get_default_font</a>()</span><br />
-      <strong>pyjsdl.font.get_default_font</strong></td>
+          <td><span class="summary-sig"><a name="get_default_font"></a><span class="summary-sig-name">get_default_font</span>()</span><br />
+      Return default font.</td>
           <td align="right" valign="top">
             
             
@@ -162,8 +165,8 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.font-module.html#get_fonts" class="summary-sig-name">get_fonts</a>()</span><br />
-      <strong>pyjsdl.font.get_fonts</strong></td>
+          <td><span class="summary-sig"><a name="get_fonts"></a><span class="summary-sig-name">get_fonts</span>()</span><br />
+      Return font names, which have fallback fonts if unavailable.</td>
           <td align="right" valign="top">
             
             
@@ -180,7 +183,7 @@
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.font-module.html#match_font" class="summary-sig-name">match_font</a>(<span class="summary-sig-arg">name</span>)</span><br />
-      <strong>pyjsdl.font.match_font</strong></td>
+      Find system font.</td>
           <td align="right" valign="top">
             
             
@@ -200,106 +203,6 @@
     <span class="table-header">Function Details</span></td>
 </tr>
 </table>
-<a name="init"></a>
-<div>
-<table class="details" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr><td>
-  <table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">init</span>()</span>
-  </h3>
-  </td><td align="right" valign="top"
-    >&nbsp;
-    </td>
-  </tr></table>
-  
-  <p><strong>pyjsdl.font.init</strong></p>
-<p>Initialize font module.</p>
-  <dl class="fields">
-  </dl>
-</td></tr></table>
-</div>
-<a name="quit"></a>
-<div>
-<table class="details" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr><td>
-  <table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">quit</span>()</span>
-  </h3>
-  </td><td align="right" valign="top"
-    >&nbsp;
-    </td>
-  </tr></table>
-  
-  <p><strong>pyjsdl.font.quit</strong></p>
-<p>Unintialize font module.</p>
-  <dl class="fields">
-  </dl>
-</td></tr></table>
-</div>
-<a name="get_init"></a>
-<div>
-<table class="details" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr><td>
-  <table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">get_init</span>()</span>
-  </h3>
-  </td><td align="right" valign="top"
-    >&nbsp;
-    </td>
-  </tr></table>
-  
-  <p><strong>pyjsdl.font.get_init</strong></p>
-<p>Check if font module is initialized.</p>
-  <dl class="fields">
-  </dl>
-</td></tr></table>
-</div>
-<a name="get_default_font"></a>
-<div>
-<table class="details" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr><td>
-  <table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">get_default_font</span>()</span>
-  </h3>
-  </td><td align="right" valign="top"
-    >&nbsp;
-    </td>
-  </tr></table>
-  
-  <p><strong>pyjsdl.font.get_default_font</strong></p>
-<p>Return default font.</p>
-  <dl class="fields">
-  </dl>
-</td></tr></table>
-</div>
-<a name="get_fonts"></a>
-<div>
-<table class="details" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr><td>
-  <table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">get_fonts</span>()</span>
-  </h3>
-  </td><td align="right" valign="top"
-    >&nbsp;
-    </td>
-  </tr></table>
-  
-  <p><strong>pyjsdl.font.get_fonts</strong></p>
-<p>Return font names, which have fallback fonts if unavailable.</p>
-  <dl class="fields">
-  </dl>
-</td></tr></table>
-</div>
 <a name="match_font"></a>
 <div>
 <table class="details" border="1" cellpadding="3"
@@ -314,7 +217,7 @@
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.font.match_font</strong></p>
+  <p>Find system font.</p>
 <p>Argument name is a font name, or comma-delimited string of font names.
 Return font string in compliant format.</p>
   <dl class="fields">
@@ -353,7 +256,7 @@ Return font string in compliant format.</p>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:45 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:11:23 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

@@ -80,10 +80,8 @@ pyjsobj.HTML5Canvas --+
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.display.Canvas-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">size</span>,
-        <span class="summary-sig-arg">buffered</span>)</span><br />
-      Return Surface subclassed from a Canvas implementation.
-The size argument is the dimension (w,h) of surface.</td>
+        <span class="summary-sig-arg">size</span>)</span><br />
+      Initialize Surface object.</td>
           <td align="right" valign="top">
             
             
@@ -262,6 +260,74 @@ The size argument is the dimension (w,h) of surface.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
+          <td><span class="summary-sig"><a name="onFocus"></a><span class="summary-sig-name">onFocus</span>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">sender</span>)</span></td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a name="onLostFocus"></a><span class="summary-sig-name">onLostFocus</span>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">sender</span>)</span></td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a name="onVisibilityChange"></a><span class="summary-sig-name">onVisibilityChange</span>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">event</span>)</span></td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a name="onPageHide"></a><span class="summary-sig-name">onPageHide</span>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">event</span>)</span></td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
           <td><span class="summary-sig"><a name="onTouchInitiate"></a><span class="summary-sig-name">onTouchInitiate</span>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">event</span>)</span></td>
           <td align="right" valign="top">
@@ -348,9 +414,7 @@ The size argument is the dimension (w,h) of surface.</td>
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a name="preventContextMenu"></a><span class="summary-sig-name">preventContextMenu</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">setting</span>=<span class="summary-sig-default">True</span>)</span><br />
-      Control contextmenu event.
-Optional bool setting to prevent event, default to True.</td>
+        <span class="summary-sig-arg">setting</span>=<span class="summary-sig-default">True</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -387,40 +451,6 @@ Optional bool setting to prevent event, default to True.</td>
         <tr>
           <td><span class="summary-sig"><a name="set_callback"></a><span class="summary-sig-name">set_callback</span>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">cb</span>)</span></td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="load_images"></a><span class="summary-sig-name">load_images</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">images</span>)</span></td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="onImagesLoaded"></a><span class="summary-sig-name">onImagesLoaded</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">images</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -517,9 +547,11 @@ Optional bool setting to prevent event, default to True.</td>
       <code><a href="pyjsdl.surface.Surface-class.html#__repr__">__repr__</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#__str__">__str__</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#blit">blit</a></code>,
+      <code><a href="pyjsdl.surface.Surface-class.html#blits">blits</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#copy">copy</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#fill">fill</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#getSubimage">getSubimage</a></code>,
+      <code><a href="pyjsdl.surface.Surface-class.html#get_alpha">get_alpha</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#get_at">get_at</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#get_colorkey">get_colorkey</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#get_height">get_height</a></code>,
@@ -529,6 +561,7 @@ Optional bool setting to prevent event, default to True.</td>
       <code><a href="pyjsdl.surface.Surface-class.html#get_size">get_size</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#get_width">get_width</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#replace_color">replace_color</a></code>,
+      <code><a href="pyjsdl.surface.Surface-class.html#set_alpha">set_alpha</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#set_at">set_at</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#set_colorkey">set_colorkey</a></code>,
       <code><a href="pyjsdl.surface.Surface-class.html#subsurface">subsurface</a></code>,
@@ -554,8 +587,7 @@ Optional bool setting to prevent event, default to True.</td>
   <table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr valign="top"><td>
   <h3 class="epydoc"><span class="sig"><span class="sig-name">__init__</span>(<span class="sig-arg">self</span>,
-        <span class="sig-arg">size</span>,
-        <span class="sig-arg">buffered</span>)</span>
+        <span class="sig-arg">size</span>)</span>
     <br /><em class="fname">(Constructor)</em>
   </h3>
   </td><td align="right" valign="top"
@@ -563,9 +595,11 @@ Optional bool setting to prevent event, default to True.</td>
     </td>
   </tr></table>
   
-  <p>Return Surface subclassed from a Canvas implementation.
-The size argument is the dimension (w,h) of surface.</p>
-<p>Module initialization places pyjsdl.Surface in module's namespace.</p>
+  <p>Initialize Surface object.</p>
+<p>Return Surface subclassed from a Canvas implementation.
+The size argument is the dimension (width, height) of surface.
+Optional flags include SRCALPHA to instantiate a transparent surface.</p>
+<p>Module initialization places Surface in module's namespace.</p>
   <dl class="fields">
     <dt>Overrides:
         <a href="pyjsdl.surface.Surface-class.html#__init__">surface.Surface.__init__</a>
@@ -631,7 +665,7 @@ The size argument is the dimension (w,h) of surface.</p>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:45 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:11:23 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

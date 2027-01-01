@@ -42,8 +42,9 @@
   <tr valign="top">
     <td width="100%">
       <span class="breadcrumbs">
-        <a href="pyj2d-module.html">Package&nbsp;pyj2d</a> ::
-        <a href="pyj2d.surface-module.html">Module&nbsp;surface</a> ::
+        pyj2d ::
+        surface ::
+        Surface ::
         Class&nbsp;Surface
       </span>
     </td>
@@ -63,24 +64,7 @@ java.awt.image.BufferedImage --+
 </pre>
 
 <hr />
-<p><strong>pyj2d.Surface</strong></p>
-<ul class="rst-simple">
-<li>Surface.get_size</li>
-<li>Surface.get_width</li>
-<li>Surface.get_height</li>
-<li>Surface.get_rect</li>
-<li>Surface.copy</li>
-<li>Surface.subsurface</li>
-<li>Surface.blit</li>
-<li>Surface.set_colorkey</li>
-<li>Surface.get_colorkey</li>
-<li>Surface.replace_color</li>
-<li>Surface.get_at</li>
-<li>Surface.set_at</li>
-<li>Surface.fill</li>
-<li>Surface.get_parent</li>
-<li>Surface.get_offset</li>
-</ul>
+Surface object.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -98,7 +82,7 @@ java.awt.image.BufferedImage --+
         <tr>
           <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">*arg</span>)</span><br />
-      Return Surface that is subclassed from java.awt.image.BufferedImage.</td>
+      Initialize Surface object.</td>
           <td align="right" valign="top">
             
             
@@ -197,10 +181,9 @@ java.awt.image.BufferedImage --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="get_rect"></a><span class="summary-sig-name">get_rect</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#get_rect" class="summary-sig-name">get_rect</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">**attr</span>)</span><br />
-      Return rect of the surface.
-An optional keyword argument of the rect position.</td>
+      Return rect of the surface.</td>
           <td align="right" valign="top">
             
             
@@ -233,10 +216,9 @@ An optional keyword argument of the rect position.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="subsurface"></a><span class="summary-sig-name">subsurface</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#subsurface" class="summary-sig-name">subsurface</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">rect</span>)</span><br />
-      Return Surface that represents a subsurface that shares data with this surface.
-The rect argument is the area of the subsurface.</td>
+      Return subsurface.</td>
           <td align="right" valign="top">
             
             
@@ -252,12 +234,65 @@ The rect argument is the area of the subsurface.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="blit"></a><span class="summary-sig-name">blit</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#blit" class="summary-sig-name">blit</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">surface</span>,
         <span class="summary-sig-arg">position</span>,
         <span class="summary-sig-arg">area</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Draw given surface on this surface at position.
-Optional area delimitates the region of given surface to draw.</td>
+      Draw given surface on this surface at position.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#blits" class="summary-sig-name">blits</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">blit_sequence</span>,
+        <span class="summary-sig-arg">doreturn</span>=<span class="summary-sig-default">True</span>)</span><br />
+      Draw a sequence of surfaces on this surface.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#set_alpha" class="summary-sig-name">set_alpha</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">alpha</span>)</span><br />
+      Set surface alpha.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a name="get_alpha"></a><span class="summary-sig-name">get_alpha</span>(<span class="summary-sig-arg">self</span>)</span><br />
+      Get surface alpha value.</td>
           <td align="right" valign="top">
             
             
@@ -328,10 +363,9 @@ Optional area delimitates the region of given surface to draw.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="get_at"></a><span class="summary-sig-name">get_at</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#get_at" class="summary-sig-name">get_at</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">pos</span>)</span><br />
-      Return color of a surface pixel.
-The pos argument represents x,y position of pixel.</td>
+      Get color of a surface pixel.</td>
           <td align="right" valign="top">
             
             
@@ -347,11 +381,10 @@ The pos argument represents x,y position of pixel.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_at"></a><span class="summary-sig-name">set_at</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.surface.Surface-class.html#set_at" class="summary-sig-name">set_at</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">pos</span>,
         <span class="summary-sig-arg">color</span>)</span><br />
-      Set color of a surface pixel.
-The arguments represent position x,y and color of pixel.</td>
+      Set color of a surface pixel.</td>
           <td align="right" valign="top">
             
             
@@ -440,13 +473,167 @@ The arguments represent position x,y and color of pixel.</td>
     </td>
   </tr></table>
   
-  <p>Return Surface that is subclassed from java.awt.image.BufferedImage.</p>
+  <p>Initialize Surface object.</p>
+<p>Surface object is subclassed from java.awt.image.BufferedImage.</p>
 <p>Alternative arguments:</p>
 <ul class="rst-simple">
-<li>Size (w,h) of surface, optional second argument of flags (SRCALPHA)</li>
+<li>Size (width, height) of surface, optional argument of flags (SRCALPHA)</li>
 <li>Bufferedimage to convert to Surface</li>
 </ul>
-<p>Module initialization places pyj2d.Surface in module's namespace.</p>
+<p>Module initialization places Surface in module's namespace.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="get_rect"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">get_rect</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">**attr</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return rect of the surface.</p>
+<p>An optional keyword argument of the rect position.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="subsurface"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">subsurface</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">rect</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return subsurface.</p>
+<p>Subsurface shares data with this surface.
+The rect argument is the area of the subsurface.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="blit"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">blit</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">surface</span>,
+        <span class="sig-arg">position</span>,
+        <span class="sig-arg">area</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Draw given surface on this surface at position.</p>
+<p>Optional area delimitates the region of given surface to draw.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="blits"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">blits</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">blit_sequence</span>,
+        <span class="sig-arg">doreturn</span>=<span class="sig-default">True</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Draw a sequence of surfaces on this surface.</p>
+<p>Argument blit_sequence of (source, dest) or (source, dest, area).
+Optional doreturn (defaults to True) to return list of rects.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_alpha"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_alpha</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">alpha</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set surface alpha.</p>
+<p>Surface alpha can have values of 0 to 255, disabled by passing None.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="get_at"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">get_at</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">pos</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Get color of a surface pixel.</p>
+<p>The pos argument represents x,y position of pixel.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_at"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_at</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">pos</span>,
+        <span class="sig-arg">color</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set color of a surface pixel.</p>
+<p>The arguments represent position x,y and color of pixel.</p>
   <dl class="fields">
   </dl>
 </td></tr></table>
@@ -483,7 +670,7 @@ The arguments represent position x,y and color of pixel.</td>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:29 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:10:46 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

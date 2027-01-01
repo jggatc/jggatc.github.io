@@ -64,8 +64,8 @@ object --+
 </pre>
 
 <hr />
-Simple profiling timer.
-Output log directed to console.
+<p>Simple profiling timer.</p>
+<p>Output log to terminal.</p>
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -81,9 +81,8 @@ Output log directed to console.
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyj2d.util.Timer-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">log</span>=<span class="summary-sig-default">'console'</span>)</span><br />
-      x.__init__(...) initializes x; see help(type(x)) for signature</td>
+          <td><span class="summary-sig"><a href="pyj2d.util.Timer-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>)</span><br />
+      Initialize timer object.</td>
           <td align="right" valign="top">
             
             
@@ -133,31 +132,12 @@ Output log directed to console.
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="lap_time"></a><span class="summary-sig-name">lap_time</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.util.Timer-class.html#lap_time" class="summary-sig-name">lap_time</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">time_i</span>=<span class="summary-sig-default">None</span>,
         <span class="summary-sig-arg">time_f</span>=<span class="summary-sig-default">None</span>,
         <span class="summary-sig-arg">number</span>=<span class="summary-sig-default">100</span>,
         <span class="summary-sig-arg">print_result</span>=<span class="summary-sig-default">True</span>)</span><br />
-      Time lapsed since previous set_time.
-Optional arguments time_i and time_f, number of calls to average, and print_results to output result.</td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="print_log"></a><span class="summary-sig-name">print_log</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">text</span>)</span><br />
-      Print text to output.</td>
+      Time lapsed since previous set_time.</td>
           <td align="right" valign="top">
             
             
@@ -218,8 +198,7 @@ Optional arguments time_i and time_f, number of calls to average, and print_resu
 <tr><td>
   <table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">__init__</span>(<span class="sig-arg">self</span>,
-        <span class="sig-arg">log</span>=<span class="sig-default">'console'</span>)</span>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">__init__</span>(<span class="sig-arg">self</span>)</span>
     <br /><em class="fname">(Constructor)</em>
   </h3>
   </td><td align="right" valign="top"
@@ -227,12 +206,36 @@ Optional arguments time_i and time_f, number of calls to average, and print_resu
     </td>
   </tr></table>
   
-  x.__init__(...) initializes x; see help(type(x)) for signature
+  Initialize timer object.
   <dl class="fields">
     <dt>Overrides:
         object.__init__
-        <dd><em class="note">(inherited documentation)</em></dd>
     </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="lap_time"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">lap_time</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">time_i</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">time_f</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">number</span>=<span class="sig-default">100</span>,
+        <span class="sig-arg">print_result</span>=<span class="sig-default">True</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Time lapsed since previous set_time.</p>
+<p>Optional arguments time_i and time_f, number of calls to average, and print results to output.
+Return lapsed time on completion.</p>
+  <dl class="fields">
   </dl>
 </td></tr></table>
 </div>
@@ -268,7 +271,7 @@ Optional arguments time_i and time_f, number of calls to average, and print_resu
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:29 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:10:46 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

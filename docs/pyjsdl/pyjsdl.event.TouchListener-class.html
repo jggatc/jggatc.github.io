@@ -56,11 +56,24 @@
 </table>
 <!-- ==================== CLASS DESCRIPTION ==================== -->
 <h1 class="epydoc">Class TouchListener</h1><p class="nomargin-top"></p>
-<p><strong>event.touchlistener</strong></p>
+<p>TouchListener object.</p>
+<blockquote>
 <ul class="rst-simple">
-<li>event.touchlistener.add_callback</li>
-<li>event.touchlistener.is_active</li>
+<li>The event.touches attribute is a list of touch objects.</li>
+<li>Use len(touches) for touch count and touches.item(&lt;index&gt;) to retrieve touch object.</li>
+<li>The touch attribute touch.clientX/touch.clientY provides touch position.</li>
+<li>Position offset checked by display getAbsoluteLeft/getAbsoluteTop/getScrollLeft/getScrollTop.</li>
+<li>Browser triggers delayed mousedown/mouseup event after touchstart/touchend event.</li>
 </ul>
+</blockquote>
+<dl class="rst-docutils">
+<dt>Refer to touch event api documentation:</dt>
+<dd><ul class="rst-first rst-last rst-simple">
+<li><a class="rst-reference external" href="https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent" target="_top">https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent</a>.</li>
+</ul>
+</dd>
+</dl>
+<p>Module initialization creates event.touchlistener instance.</p>
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -78,7 +91,7 @@
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.event.TouchListener-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">canvas</span>)</span><br />
-      Touch event listener.</td>
+      Initialize touch event listener.</td>
           <td align="right" valign="top">
             
             
@@ -94,7 +107,8 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="activate"></a><span class="summary-sig-name">activate</span>(<span class="summary-sig-arg">self</span>)</span></td>
+          <td><span class="summary-sig"><a href="pyjsdl.event.TouchListener-class.html#activate" class="summary-sig-name">activate</a>(<span class="summary-sig-arg">self</span>)</span><br />
+      Touch event listeners activated.</td>
           <td align="right" valign="top">
             
             
@@ -110,12 +124,9 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="add_callback"></a><span class="summary-sig-name">add_callback</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.event.TouchListener-class.html#add_callback" class="summary-sig-name">add_callback</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">callback</span>)</span><br />
-      Add callback object to receive touch events.
-The callback should have methods onTouchStart, onTouchEnd, onTouchMove, and onTouchCancel.
-Optional callback method onTouchInitiate used to report initial touch event detection.
-Callback methods will be called with an event argument.</td>
+      Add callback object to receive touch events.</td>
           <td align="right" valign="top">
             
             
@@ -168,18 +179,53 @@ Callback methods will be called with an event argument.</td>
     </td>
   </tr></table>
   
-  <p>Touch event listener.</p>
-<dl class="rst-docutils">
-<dt>Refer to touch event api documentation:</dt>
-<dd><a class="rst-reference external" href="https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent" target="_top">https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent</a>.</dd>
-<dt>Notes:</dt>
-<dd>The event.touches attribute is a list of touch objects.
-Use len(touches) for touch count and touches.item(&lt;index&gt;) to retrieve touch object.
-The touch attribute touch.clientX/touch.clientY provides touch position.
-Position offset checked by display getAbsoluteLeft/getAbsoluteTop/getScrollLeft/getScrollTop.
-Browser triggers delayed mousedown/mouseup event after touchstart/touchend event.</dd>
-</dl>
-<p>Module initialization creates pyjsdl.event.touchlistener instance.</p>
+  <p>Initialize touch event listener.</p>
+<p>Add touchstart listener to detect initial touch.
+The event.touchlistener has been instantiated on Canvas.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="activate"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">activate</span>(<span class="sig-arg">self</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Touch event listeners activated.</p>
+<p>Activation of touch events touchstart, touchend, touchmove and touchcancel.
+The event.touchlistener activated on Canvas when initial touch detected.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="add_callback"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">add_callback</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">callback</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Add callback object to receive touch events.</p>
+<p>Callback requires methods onTouchStart, onTouchEnd, onTouchMove, and onTouchCancel.
+Optional callback method onTouchInitiate to report initial touch event detection.
+Callback methods will be called with an event argument.</p>
   <dl class="fields">
   </dl>
 </td></tr></table>
@@ -216,7 +262,7 @@ Browser triggers delayed mousedown/mouseup event after touchstart/touchend event
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:46 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:11:23 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

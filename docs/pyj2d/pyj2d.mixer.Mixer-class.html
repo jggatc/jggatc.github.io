@@ -63,24 +63,7 @@ java.lang.Runnable --+
 </pre>
 
 <hr />
-<p><strong>pyj2d.mixer</strong></p>
-<ul class="rst-simple">
-<li>pyj2d.mixer.init</li>
-<li>pyj2d.mixer.quit</li>
-<li>pyj2d.mixer.get_init</li>
-<li>pyj2d.mixer.stop</li>
-<li>pyj2d.mixer.pause</li>
-<li>pyj2d.mixer.unpause</li>
-<li>pyj2d.mixer.fadeout</li>
-<li>pyj2d.mixer.set_num_channels</li>
-<li>pyj2d.mixer.get_num_channels</li>
-<li>pyj2d.mixer.set_reserved</li>
-<li>pyj2d.mixer.find_channel</li>
-<li>pyj2d.mixer.get_busy</li>
-<li>pyj2d.mixer.Sound</li>
-<li>pyj2d.mixer.Channel</li>
-<li>pyj2d.mixer.music</li>
-</ul>
+Mixer object.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -112,18 +95,12 @@ java.lang.Runnable --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="init"></a><span class="summary-sig-name">init</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.mixer.Mixer-class.html#init" class="summary-sig-name">init</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">frequency</span>=<span class="summary-sig-default">22050</span>,
         <span class="summary-sig-arg">size</span>=<span class="summary-sig-default">-16</span>,
         <span class="summary-sig-arg">channels</span>=<span class="summary-sig-default">2</span>,
         <span class="summary-sig-arg">buffer</span>=<span class="summary-sig-default">4096</span>)</span><br />
-      Mixer initialization.
-Argument sampled frequency, bit size, channels, and buffer.
-Currently implements PCM 16-bit audio.
-Plays WAV, AIFF, and AU sampled audio.
-To specify BigEndian format of AIFF and AU, use size of float type.
-The mixing is done by Mixer.class, compiled with 'javac Mixer.java'.
-For JAR creation include with 'jar uvf App.jar pyj2d/Mixer.class'.</td>
+      Mixer initialization.</td>
           <td align="right" valign="top">
             
             
@@ -263,10 +240,9 @@ For JAR creation include with 'jar uvf App.jar pyj2d/Mixer.class'.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_num_channels"></a><span class="summary-sig-name">set_num_channels</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.mixer.Mixer-class.html#set_num_channels" class="summary-sig-name">set_num_channels</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">count</span>)</span><br />
-      Set maximum mixer channels.
-Argument channel count.</td>
+      Set maximum mixer channels.</td>
           <td align="right" valign="top">
             
             
@@ -299,10 +275,9 @@ Argument channel count.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_reserved"></a><span class="summary-sig-name">set_reserved</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.mixer.Mixer-class.html#set_reserved" class="summary-sig-name">set_reserved</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">count</span>)</span><br />
-      Reserve channel.
-Argument reserved channel count.</td>
+      Reserve channel.</td>
           <td align="right" valign="top">
             
             
@@ -318,10 +293,9 @@ Argument reserved channel count.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="find_channel"></a><span class="summary-sig-name">find_channel</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.mixer.Mixer-class.html#find_channel" class="summary-sig-name">find_channel</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">force</span>=<span class="summary-sig-default">False</span>)</span><br />
-      Get an inactive mixer channel.
-Optional force attribute return longest running channel if all active.</td>
+      Get an inactive mixer channel.</td>
           <td align="right" valign="top">
             
             
@@ -349,6 +323,108 @@ Optional force attribute return longest running channel if all active.</td>
     </td>
   </tr>
 </table>
+<!-- ==================== METHOD DETAILS ==================== -->
+<a name="section-MethodDetails"></a>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Method Details</span></td>
+</tr>
+</table>
+<a name="init"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">init</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">frequency</span>=<span class="sig-default">22050</span>,
+        <span class="sig-arg">size</span>=<span class="sig-default">-16</span>,
+        <span class="sig-arg">channels</span>=<span class="sig-default">2</span>,
+        <span class="sig-arg">buffer</span>=<span class="sig-default">4096</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Mixer initialization.</p>
+<p>Argument sampled frequency, bit size, channels, and buffer.
+Currently implements PCM 16-bit audio.
+Plays WAV, AIFF, and AU sampled audio.
+To specify BigEndian format of AIFF and AU, use size of float type.
+The mixing is done by Mixer.class, compiled with 'javac Mixer.java'.
+For JAR creation include with 'jar uvf App.jar pyj2d/Mixer.class'.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_num_channels"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_num_channels</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">count</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set maximum mixer channels.</p>
+<p>Argument channel count.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_reserved"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_reserved</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">count</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Reserve channel.</p>
+<p>Argument reserved channel count.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="find_channel"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">find_channel</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">force</span>=<span class="sig-default">False</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Get an inactive mixer channel.</p>
+<p>Optional force attribute return longest running channel if all active.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<br />
 <!-- ==================== NAVIGATION BAR ==================== -->
 <table class="navbar" border="0" width="100%" cellpadding="0"
        bgcolor="#a0c0ff" cellspacing="0">
@@ -380,7 +456,7 @@ Optional force attribute return longest running channel if all active.</td>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:29 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:10:46 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

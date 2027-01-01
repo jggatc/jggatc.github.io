@@ -63,21 +63,7 @@ object --+
 </pre>
 
 <hr />
-<p><strong>pyjsdl.event</strong></p>
-<ul class="rst-simple">
-<li>pyjsdl.event.pump</li>
-<li>pyjsdl.event.get</li>
-<li>pyjsdl.event.poll</li>
-<li>pyjsdl.event.wait</li>
-<li>pyjsdl.event.peek</li>
-<li>pyjsdl.event.clear</li>
-<li>pyjsdl.event.event_name</li>
-<li>pyjsdl.event.set_blocked</li>
-<li>pyjsdl.event.set_allowed</li>
-<li>pyjsdl.event.get_blocked</li>
-<li>pyjsdl.event.post</li>
-<li>pyjsdl.event.Event</li>
-</ul>
+Event processing construct.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -94,7 +80,7 @@ object --+
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>)</span><br />
-      Maintain events received from browser.</td>
+      Initialize Event object.</td>
           <td align="right" valign="top">
             
             
@@ -110,8 +96,8 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="pump"></a><span class="summary-sig-name">pump</span>(<span class="summary-sig-arg">self</span>)</span><br />
-      Process events to reduce queue overflow, unnecessary if processing with other methods.</td>
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#pump" class="summary-sig-name">pump</a>(<span class="summary-sig-arg">self</span>)</span><br />
+      Process event queue.</td>
           <td align="right" valign="top">
             
             
@@ -127,10 +113,9 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="get"></a><span class="summary-sig-name">get</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#get" class="summary-sig-name">get</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">eventType</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Return list of events, and queue is reset.
-Optional eventType argument of single or list of event type(s) to return.</td>
+      Return list of events, and queue is reset.</td>
           <td align="right" valign="top">
             
             
@@ -146,24 +131,7 @@ Optional eventType argument of single or list of event type(s) to return.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="poll"></a><span class="summary-sig-name">poll</span>(<span class="summary-sig-arg">self</span>)</span><br />
-      Return an event from the queue, or event type NOEVENT if none present.</td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="wait"></a><span class="summary-sig-name">wait</span>(<span class="summary-sig-arg">self</span>)</span><br />
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#poll" class="summary-sig-name">poll</a>(<span class="summary-sig-arg">self</span>)</span><br />
       Return an event from the queue.</td>
           <td align="right" valign="top">
             
@@ -180,10 +148,8 @@ Optional eventType argument of single or list of event type(s) to return.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="peek"></a><span class="summary-sig-name">peek</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">eventType</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Check if an event of given type is present.
-Optional eventType argument specifies event type or list, which defaults to all.</td>
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#wait" class="summary-sig-name">wait</a>(<span class="summary-sig-arg">self</span>)</span><br />
+      Return an event from the queue.</td>
           <td align="right" valign="top">
             
             
@@ -199,10 +165,27 @@ Optional eventType argument specifies event type or list, which defaults to all.
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="clear"></a><span class="summary-sig-name">clear</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#peek" class="summary-sig-name">peek</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">eventType</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Remove events of a given type from queue.
-Optional eventType argument specifies event type or list, which defaults to all.</td>
+      Check if an event of given type is present.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#clear" class="summary-sig-name">clear</a>(<span class="summary-sig-arg">self</span>,
+        <span class="summary-sig-arg">eventType</span>=<span class="summary-sig-default">None</span>)</span><br />
+      Remove events of a given type from queue.</td>
           <td align="right" valign="top">
             
             
@@ -236,7 +219,7 @@ Optional eventType argument specifies event type or list, which defaults to all.
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_blocked"></a><span class="summary-sig-name">set_blocked</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#set_blocked" class="summary-sig-name">set_blocked</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">eventType</span>)</span><br />
       Block specified event type(s) from queue.</td>
           <td align="right" valign="top">
@@ -254,7 +237,7 @@ Optional eventType argument specifies event type or list, which defaults to all.
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_allowed"></a><span class="summary-sig-name">set_allowed</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.event.Event-class.html#set_allowed" class="summary-sig-name">set_allowed</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">eventType</span>)</span><br />
       Set allowed event type(s) on queue.</td>
           <td align="right" valign="top">
@@ -361,12 +344,179 @@ Optional eventType argument specifies event type or list, which defaults to all.
     </td>
   </tr></table>
   
-  <p>Maintain events received from browser.</p>
-<p>Module initialization creates pyjsdl.event instance.</p>
+  <p>Initialize Event object.</p>
+<p>Maintain events received from browser.
+Module initialization creates pyjsdl.event instance.</p>
   <dl class="fields">
     <dt>Overrides:
         object.__init__
     </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="pump"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">pump</span>(<span class="sig-arg">self</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Process event queue.</p>
+<p>Process events to reduce queue overflow, unnecessary if processing with other methods.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="get"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">get</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">eventType</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return list of events, and queue is reset.</p>
+<p>Optional eventType argument of single or list of event type(s) to return.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="poll"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">poll</span>(<span class="sig-arg">self</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return an event from the queue.</p>
+<p>Return event type NOEVENT if none present.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="wait"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">wait</span>(<span class="sig-arg">self</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return an event from the queue.</p>
+<p>Return None if queue is empty.
+Waiting not implemented.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="peek"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">peek</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">eventType</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Check if an event of given type is present.</p>
+<p>Optional eventType argument specifies event type or list, which defaults to all.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="clear"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">clear</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">eventType</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Remove events of a given type from queue.</p>
+<p>Optional eventType argument specifies event type or list, which defaults to all.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_blocked"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_blocked</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">eventType</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Block specified event type(s) from queue.</p>
+<p>If None is argument, all event types are blocked.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_allowed"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_allowed</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">eventType</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set allowed event type(s) on queue.</p>
+<p>If None is argument, all event types are allowed.</p>
+  <dl class="fields">
   </dl>
 </td></tr></table>
 </div>
@@ -402,7 +552,7 @@ Optional eventType argument specifies event type or list, which defaults to all.
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:45 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:11:23 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

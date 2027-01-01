@@ -34,7 +34,7 @@
       <th class="navbar" align="right" width="100%">
         <table border="0" cellpadding="0" cellspacing="0">
           <tr><th class="navbar" align="center"
-            ><a href="https://gatc.ca/projects/pyjsdl-ts" target="_top">Pyjsdl Module</a></th>
+            ><a href="https://gatc.ca/projects/pyjsdl-webgl" target="_top">Pyjsdl Module</a></th>
           </tr></table></th>
   </tr>
 </table>
@@ -55,6 +55,9 @@
 </table>
 <!-- ==================== MODULE DESCRIPTION ==================== -->
 <h1 class="epydoc">Module sprite</h1><p class="nomargin-top"></p>
+<p><strong>Sprite module</strong></p>
+<p>The module provides sprite object functionality.</p>
+
 <!-- ==================== CLASSES ==================== -->
 <a name="section-Classes"></a>
 <table class="summary" border="1" cellpadding="3"
@@ -68,15 +71,7 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.sprite.Sprite-class.html" class="summary-name">Sprite</a><br />
-      <strong>pyjsdl.sprite.Sprite</strong>
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-        <a href="pyjsdl.sprite.DirtySprite-class.html" class="summary-name">DirtySprite</a><br />
-      <strong>pyjsdl.sprite.Sprite</strong>
+      Sprite object.
     </td>
   </tr>
 <tr>
@@ -84,23 +79,7 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.sprite.Group-class.html" class="summary-name">Group</a><br />
-      <strong>pyjsdl.sprite.Group</strong>
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-        <a href="pyjsdl.sprite.RenderPlain-class.html" class="summary-name">RenderPlain</a><br />
-      <strong>pyjsdl.sprite.RenderPlain</strong>
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-        <a href="pyjsdl.sprite.RenderClear-class.html" class="summary-name">RenderClear</a><br />
-      <strong>pyjsdl.sprite.RenderClear</strong>
+      Group object.
     </td>
   </tr>
 <tr>
@@ -108,7 +87,7 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.sprite.GroupSingle-class.html" class="summary-name">GroupSingle</a><br />
-      <strong>pyjsdl.sprite.GroupSingle</strong>
+      GroupSingle object.
     </td>
   </tr>
 <tr>
@@ -116,7 +95,7 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.sprite.RenderUpdates-class.html" class="summary-name">RenderUpdates</a><br />
-      <strong>pyjsdl.sprite.RenderUpdates</strong>
+      RenderUpdates object.
     </td>
   </tr>
 <tr>
@@ -124,7 +103,7 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.sprite.OrderedUpdates-class.html" class="summary-name">OrderedUpdates</a><br />
-      <strong>pyjsdl.sprite.OrderedUpdates</strong>
+      OrderUpdates object.
     </td>
   </tr>
 <tr>
@@ -132,15 +111,15 @@
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
         <a href="pyjsdl.sprite.LayeredUpdates-class.html" class="summary-name">LayeredUpdates</a><br />
-      <strong>pyjsdl.sprite.LayeredUpdates</strong>
+      LayeredUpdates object.
     </td>
   </tr>
 <tr>
     <td width="15%" align="right" valign="top" class="summary">
       <span class="summary-type">&nbsp;</span>
     </td><td class="summary">
-        <a href="pyjsdl.sprite.LayeredDirty-class.html" class="summary-name">LayeredDirty</a><br />
-      <strong>pyjsdl.sprite.LayeredDirty</strong>
+        <a href="pyjsdl.sprite.SceneRender-class.html" class="summary-name">SceneRender</a><br />
+      SceneRender object.
     </td>
   </tr>
 </table>
@@ -178,7 +157,7 @@
         <span class="summary-sig-arg">group</span>,
         <span class="summary-sig-arg">dokill</span>,
         <span class="summary-sig-arg">collided</span>=<span class="summary-sig-default">None</span>)</span><br />
-      <strong>pyjsdl.sprite.spritecollide</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -196,7 +175,7 @@
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.sprite-module.html#collide_rect" class="summary-sig-name">collide_rect</a>(<span class="summary-sig-arg">sprite1</span>,
         <span class="summary-sig-arg">sprite2</span>)</span><br />
-      <strong>pyjsdl.sprite.collide_rect</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -213,7 +192,7 @@
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.sprite-module.html#collide_rect_ratio" class="summary-sig-name">collide_rect_ratio</a>(<span class="summary-sig-arg">ratio</span>)</span><br />
-      <strong>pyjsdl.sprite.collide_rect_ratio</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -231,7 +210,7 @@
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.sprite-module.html#collide_circle" class="summary-sig-name">collide_circle</a>(<span class="summary-sig-arg">sprite1</span>,
         <span class="summary-sig-arg">sprite2</span>)</span><br />
-      <strong>pyjsdl.sprite.collide_circle</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -248,7 +227,7 @@
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.sprite-module.html#collide_circle_ratio" class="summary-sig-name">collide_circle_ratio</a>(<span class="summary-sig-arg">ratio</span>)</span><br />
-      <strong>pyjsdl.sprite.collide_circle_ratio</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -266,7 +245,7 @@
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.sprite-module.html#collide_mask" class="summary-sig-name">collide_mask</a>(<span class="summary-sig-arg">sprite1</span>,
         <span class="summary-sig-arg">sprite2</span>)</span><br />
-      <strong>pyjsdl.sprite.collide_mask</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -286,7 +265,7 @@
         <span class="summary-sig-arg">group2</span>,
         <span class="summary-sig-arg">dokill1</span>,
         <span class="summary-sig-arg">dokill2</span>)</span><br />
-      <strong>pyjsdl.sprite.groupcollide</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -304,7 +283,7 @@
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.sprite-module.html#spritecollideany" class="summary-sig-name">spritecollideany</a>(<span class="summary-sig-arg">sprite</span>,
         <span class="summary-sig-arg">group</span>)</span><br />
-      <strong>pyjsdl.sprite.spritecollideany</strong></td>
+      Sprite collision function.</td>
           <td align="right" valign="top">
             
             
@@ -341,7 +320,7 @@
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.spritecollide</strong></p>
+  <p>Sprite collision function.</p>
 <p>Return list of sprites in group that intersect with sprite.
 The dokill argument is a bool, True removes sprites that collide from all groups.
 An optional collided is a callback function taking two sprites and return bool collision.</p>
@@ -364,7 +343,7 @@ An optional collided is a callback function taking two sprites and return bool c
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.collide_rect</strong></p>
+  <p>Sprite collision function.</p>
 <p>Check if the rects of the two sprites intersect.
 Can be used as spritecollide callback function.</p>
   <dl class="fields">
@@ -385,7 +364,7 @@ Can be used as spritecollide callback function.</p>
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.collide_rect_ratio</strong></p>
+  <p>Sprite collision function.</p>
 <p>Return a callable that checks if the rects of the two sprites intersect.
 The ratio attribute will determine scaling of the rect, where 1.0 is same size.
 Can be used as spritecollide callback function.</p>
@@ -408,7 +387,7 @@ Can be used as spritecollide callback function.</p>
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.collide_circle</strong></p>
+  <p>Sprite collision function.</p>
 <p>Check two sprites intersect by checking by intersection of circle around their centers.
 Will use sprite radius attribute or circle will encompass rect attribute.
 Can be used as spritecollide callback function.</p>
@@ -430,7 +409,7 @@ Can be used as spritecollide callback function.</p>
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.collide_circle_ratio</strong></p>
+  <p>Sprite collision function.</p>
 <p>Return a callable that checks two sprites intersect by checking by intersection of circle around their centers.
 The ratio attribute will determine scaling of the circle, where 1.0 is same size.
 Will use sprite radius attribute or circle will encompass rect attribute.
@@ -454,7 +433,7 @@ Can be used as spritecollide callback function.</p>
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.collide_mask</strong></p>
+  <p>Sprite collision function.</p>
 <p>Check if mask of sprites intersect.
 Will use sprite mask attribute or mask generated from image attribute.
 Can be used as spritecollide callback function.</p>
@@ -479,7 +458,7 @@ Can be used as spritecollide callback function.</p>
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.groupcollide</strong></p>
+  <p>Sprite collision function.</p>
 <p>Return dictionary of sprites in group1 with list of sprites in group2 that intersect.
 Use dictionary get method to retrieve intersecting sprites for a sprite key.
 The dokill argument is a bool, True removes sprites that collide from all groups.</p>
@@ -502,7 +481,7 @@ The dokill argument is a bool, True removes sprites that collide from all groups
     </td>
   </tr></table>
   
-  <p><strong>pyjsdl.sprite.spritecollideany</strong></p>
+  <p>Sprite collision function.</p>
 <p>Check if sprite intersect with any sprites in group.</p>
   <dl class="fields">
   </dl>
@@ -533,14 +512,14 @@ The dokill argument is a bool, True removes sprites that collide from all groups
       <th class="navbar" align="right" width="100%">
         <table border="0" cellpadding="0" cellspacing="0">
           <tr><th class="navbar" align="center"
-            ><a href="https://gatc.ca/projects/pyjsdl-ts" target="_top">Pyjsdl Module</a></th>
+            ><a href="https://gatc.ca/projects/pyjsdl-webgl" target="_top">Pyjsdl Module</a></th>
           </tr></table></th>
   </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:57 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:22:14 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

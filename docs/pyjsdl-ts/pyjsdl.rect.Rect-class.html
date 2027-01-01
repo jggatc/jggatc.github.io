@@ -42,8 +42,9 @@
   <tr valign="top">
     <td width="100%">
       <span class="breadcrumbs">
-        <a href="pyjsdl-module.html">Package&nbsp;pyjsdl</a> ::
-        <a href="pyjsdl.rect-module.html">Module&nbsp;rect</a> ::
+        pyjsdl ::
+        rect ::
+        Rect ::
         Class&nbsp;Rect
       </span>
     </td>
@@ -56,35 +57,7 @@
 </table>
 <!-- ==================== CLASS DESCRIPTION ==================== -->
 <h1 class="epydoc">Class Rect</h1><p class="nomargin-top"></p>
-<pre class="base-tree">
-object --+
-         |
-        <strong class="uidshort">Rect</strong>
-</pre>
-
-<hr />
-<p><strong>pyjsdl.Rect</strong></p>
-<ul class="rst-simple">
-<li>Rect.copy</li>
-<li>Rect.move</li>
-<li>Rect.move_ip</li>
-<li>Rect.inflate</li>
-<li>Rect.inflate_ip</li>
-<li>Rect.contains</li>
-<li>Rect.union</li>
-<li>Rect.union_ip</li>
-<li>Rect.unionall</li>
-<li>Rect.unionall_ip</li>
-<li>Rect.clamp</li>
-<li>Rect.clamp_ip</li>
-<li>Rect.clip</li>
-<li>Rect.collidepoint</li>
-<li>Rect.colliderect</li>
-<li>Rect.collidelist</li>
-<li>Rect.collidelistall</li>
-<li>Rect.collidedict</li>
-<li>Rect.collidedictall</li>
-</ul>
+Rect object.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -102,7 +75,7 @@ object --+
         <tr>
           <td><span class="summary-sig"><a href="pyjsdl.rect.Rect-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">*args</span>)</span><br />
-      Return Rect object.</td>
+      Initialize Rect object.</td>
           <td align="right" valign="top">
             
             
@@ -118,8 +91,7 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.rect.Rect-class.html#__str__" class="summary-sig-name">__str__</a>(<span class="summary-sig-arg">self</span>)</span><br />
-      str(x)</td>
+          <td><span class="summary-sig"><a name="__str__"></a><span class="summary-sig-name">__str__</span>(<span class="summary-sig-arg">self</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -135,8 +107,7 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a href="pyjsdl.rect.Rect-class.html#__repr__" class="summary-sig-name">__repr__</a>(<span class="summary-sig-arg">self</span>)</span><br />
-      repr(x)</td>
+          <td><span class="summary-sig"><a name="__repr__"></a><span class="summary-sig-name">__repr__</span>(<span class="summary-sig-arg">self</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -153,7 +124,7 @@ object --+
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a name="__getitem__"></a><span class="summary-sig-name">__getitem__</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">key</span>)</span></td>
+        <span class="summary-sig-arg">index</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -170,7 +141,7 @@ object --+
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a name="__setitem__"></a><span class="summary-sig-name">__setitem__</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">key</span>,
+        <span class="summary-sig-arg">index</span>,
         <span class="summary-sig-arg">val</span>)</span></td>
           <td align="right" valign="top">
             
@@ -285,42 +256,6 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="setLocation"></a><span class="summary-sig-name">setLocation</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">x</span>,
-        <span class="summary-sig-arg">y</span>)</span></td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="setSize"></a><span class="summary-sig-name">setSize</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">w</span>,
-        <span class="summary-sig-arg">h</span>)</span></td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
           <td><span class="summary-sig"><a name="copy"></a><span class="summary-sig-name">copy</span>(<span class="summary-sig-arg">self</span>)</span><br />
       Returns Rect that is a copy of this rect.</td>
           <td align="right" valign="top">
@@ -411,24 +346,6 @@ object --+
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
           <td><span class="summary-sig"><a name="clip"></a><span class="summary-sig-name">clip</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">rect</span>)</span><br />
-      Return Rect representing this rect clipped by rect.</td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="intersection"></a><span class="summary-sig-name">intersection</span>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">rect</span>)</span><br />
       Return Rect representing this rect clipped by rect.</td>
           <td align="right" valign="top">
@@ -590,15 +507,9 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set"></a><span class="summary-sig-name">set</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.rect.Rect-class.html#set" class="summary-sig-name">set</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">*args</span>)</span><br />
-      Set rect x,y,width,height attributes to argument.
-Alternative arguments:
-* x,y,w,h
-* (x,y),(w,h)
-* (x,y,w,h)
-* Rect
-* Obj with rect attribute</td>
+      Set rect x,y,width,height attributes to argument.</td>
           <td align="right" valign="top">
             
             
@@ -707,6 +618,22 @@ Alternative arguments:
           <td><span class="summary-sig"><a name="collidedictall"></a><span class="summary-sig-name">collidedictall</span>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">rects</span>)</span><br />
       Return list of (key,value) from rects dict that collide with this rect.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a name="toString"></a><span class="summary-sig-name">toString</span>(<span class="summary-sig-arg">self</span>)</span></td>
           <td align="right" valign="top">
             
             
@@ -1090,38 +1017,6 @@ Alternative arguments:
       
     </td>
   </tr>
-  <tr>
-    <td colspan="2" class="summary">
-    <p class="indent-wrapped-lines"><b>Inherited from <code>object</code></b>:
-      <code>__delattr__</code>,
-      <code>__format__</code>,
-      <code>__getattribute__</code>,
-      <code>__hash__</code>,
-      <code>__new__</code>,
-      <code>__reduce__</code>,
-      <code>__reduce_ex__</code>,
-      <code>__setattr__</code>,
-      <code>__sizeof__</code>,
-      <code>__subclasshook__</code>
-      </p>
-    </td>
-  </tr>
-</table>
-<!-- ==================== PROPERTIES ==================== -->
-<a name="section-Properties"></a>
-<table class="summary" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr bgcolor="#70b0f0" class="table-header">
-  <td align="left" colspan="2" class="table-header">
-    <span class="table-header">Properties</span></td>
-</tr>
-  <tr>
-    <td colspan="2" class="summary">
-    <p class="indent-wrapped-lines"><b>Inherited from <code>object</code></b>:
-      <code>__class__</code>
-      </p>
-    </td>
-  </tr>
 </table>
 <!-- ==================== METHOD DETAILS ==================== -->
 <a name="section-MethodDetails"></a>
@@ -1148,7 +1043,7 @@ Alternative arguments:
     </td>
   </tr></table>
   
-  <p>Return Rect object.</p>
+  <p>Initialize Rect object.</p>
 <p>Alternative arguments:</p>
 <ul class="rst-simple">
 <li>x, y, width, height</li>
@@ -1164,59 +1059,35 @@ topleft, bottomleft, topright, bottomright
 midtop, midleft, midbottom, midright
 center, centerx, centery
 size, w, h</p>
-<p>Module initialization places pyjsdl.Rect in module's namespace.</p>
+<p>Operator and index functionality requires __pragma__ ('opov').</p>
+<p>Module initialization places Rect in module's namespace.</p>
   <dl class="fields">
-    <dt>Overrides:
-        object.__init__
-    </dt>
   </dl>
 </td></tr></table>
 </div>
-<a name="__str__"></a>
+<a name="set"></a>
 <div>
 <table class="details" border="1" cellpadding="3"
        cellspacing="0" width="100%" bgcolor="white">
 <tr><td>
   <table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">__str__</span>(<span class="sig-arg">self</span>)</span>
-    <br /><em class="fname">(Informal representation operator)</em>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">*args</span>)</span>
   </h3>
   </td><td align="right" valign="top"
     >&nbsp;
     </td>
   </tr></table>
   
-  str(x)
+  <p>Set rect x,y,width,height attributes to argument.</p>
+<p>Alternative arguments:
+* x,y,w,h
+* (x,y),(w,h)
+* (x,y,w,h)
+* Rect
+* Obj with rect attribute</p>
   <dl class="fields">
-    <dt>Overrides:
-        object.__str__
-        <dd><em class="note">(inherited documentation)</em></dd>
-    </dt>
-  </dl>
-</td></tr></table>
-</div>
-<a name="__repr__"></a>
-<div>
-<table class="details" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr><td>
-  <table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">__repr__</span>(<span class="sig-arg">self</span>)</span>
-    <br /><em class="fname">(Representation operator)</em>
-  </h3>
-  </td><td align="right" valign="top"
-    >&nbsp;
-    </td>
-  </tr></table>
-  
-  repr(x)
-  <dl class="fields">
-    <dt>Overrides:
-        object.__repr__
-        <dd><em class="note">(inherited documentation)</em></dd>
-    </dt>
   </dl>
 </td></tr></table>
 </div>
@@ -1780,7 +1651,7 @@ size, w, h</p>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:58 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:22:03 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

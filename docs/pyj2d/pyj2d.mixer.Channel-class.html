@@ -63,22 +63,7 @@ object --+
 </pre>
 
 <hr />
-<p><strong>pyj2d.mixer.Channel</strong></p>
-<ul class="rst-simple">
-<li>Channel.play</li>
-<li>Channel.stop</li>
-<li>Channel.pause</li>
-<li>Channel.unpause</li>
-<li>Channel.fadeout</li>
-<li>Channel.set_volume</li>
-<li>Channel.get_volume</li>
-<li>Channel.get_busy</li>
-<li>Channel.get_sound</li>
-<li>Channel.queue</li>
-<li>Channel.get_queue</li>
-<li>Channel.set_endevent</li>
-<li>Channel.get_endevent</li>
-</ul>
+Channel object.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -96,7 +81,7 @@ object --+
         <tr>
           <td><span class="summary-sig"><a href="pyj2d.mixer.Channel-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">id</span>)</span><br />
-      x.__init__(...) initializes x; see help(type(x)) for signature</td>
+      Initialize channel object.</td>
           <td align="right" valign="top">
             
             
@@ -112,14 +97,12 @@ object --+
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="play"></a><span class="summary-sig-name">play</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.mixer.Channel-class.html#play" class="summary-sig-name">play</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">sound</span>,
         <span class="summary-sig-arg">loops</span>=<span class="summary-sig-default">0</span>,
         <span class="summary-sig-arg">maxtime</span>=<span class="summary-sig-default">0</span>,
         <span class="summary-sig-arg">fade_ms</span>=<span class="summary-sig-default">0</span>)</span><br />
-      Play sound on channel.
-Argument sound to play, loops is repeat number or -1 for continuous,
-maxtime is maximum play time, and fade_ms is fade-in time.</td>
+      Play sound on channel.</td>
           <td align="right" valign="top">
             
             
@@ -204,11 +187,10 @@ maxtime is maximum play time, and fade_ms is fade-in time.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_volume"></a><span class="summary-sig-name">set_volume</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.mixer.Channel-class.html#set_volume" class="summary-sig-name">set_volume</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">volume</span>,
         <span class="summary-sig-arg">volume2</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Set channel volume of sound playing.
-Argument volume of value 0.0 to 1.0, setting for both speakers when single, stereo l/r speakers with second value.</td>
+      Set channel volume of sound playing.</td>
           <td align="right" valign="top">
             
             
@@ -310,11 +292,9 @@ Argument volume of value 0.0 to 1.0, setting for both speakers when single, ster
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="set_endevent"></a><span class="summary-sig-name">set_endevent</span>(<span class="summary-sig-arg">self</span>,
+          <td><span class="summary-sig"><a href="pyj2d.mixer.Channel-class.html#set_endevent" class="summary-sig-name">set_endevent</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">eventType</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Set endevent for sound channel.
-Argument eventType is event type (eg. USEREVENT+num).
-Without an argument resets endevent to NOEVENT type.</td>
+      Set endevent for sound channel.</td>
           <td align="right" valign="top">
             
             
@@ -401,12 +381,81 @@ Without an argument resets endevent to NOEVENT type.</td>
     </td>
   </tr></table>
   
-  x.__init__(...) initializes x; see help(type(x)) for signature
+  <p>Initialize channel object.</p>
+<p>Argument id specifies channel, value between 0 and maximum mixer channels.</p>
   <dl class="fields">
     <dt>Overrides:
         object.__init__
-        <dd><em class="note">(inherited documentation)</em></dd>
     </dt>
+  </dl>
+</td></tr></table>
+</div>
+<a name="play"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">play</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">sound</span>,
+        <span class="sig-arg">loops</span>=<span class="sig-default">0</span>,
+        <span class="sig-arg">maxtime</span>=<span class="sig-default">0</span>,
+        <span class="sig-arg">fade_ms</span>=<span class="sig-default">0</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Play sound on channel.</p>
+<p>Argument sound to play, loops is repeat number or -1 for continuous,
+maxtime is maximum play time, and fade_ms is fade-in time.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_volume"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_volume</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">volume</span>,
+        <span class="sig-arg">volume2</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set channel volume of sound playing.</p>
+<p>Argument volume of value 0.0 to 1.0, setting for both speakers when single, stereo l/r speakers with second value.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="set_endevent"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_endevent</span>(<span class="sig-arg">self</span>,
+        <span class="sig-arg">eventType</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Set endevent for sound channel.</p>
+<p>Argument eventType is event type (eg. USEREVENT+num).
+Without an argument resets endevent to NOEVENT type.</p>
+  <dl class="fields">
   </dl>
 </td></tr></table>
 </div>
@@ -442,7 +491,7 @@ Without an argument resets endevent to NOEVENT type.</td>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:29 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:10:46 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

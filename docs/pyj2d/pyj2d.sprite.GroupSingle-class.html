@@ -66,10 +66,7 @@ object --+
 </pre>
 
 <hr />
-<p><strong>pyj2d.sprite.GroupSingle</strong></p>
-<ul class="rst-simple">
-<li>Group subclass</li>
-</ul>
+GroupSingle object.
 
 <!-- ==================== INSTANCE METHODS ==================== -->
 <a name="section-InstanceMethods"></a>
@@ -87,25 +84,7 @@ object --+
         <tr>
           <td><span class="summary-sig"><a href="pyj2d.sprite.GroupSingle-class.html#__init__" class="summary-sig-name">__init__</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">sprite</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Return GroupSingle, a Group subclass that holds a single sprite.
-Can optionally be called with sprite to add.</td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a name="__getattr__"></a><span class="summary-sig-name">__getattr__</span>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">attr</span>)</span></td>
+      Initialize GroupSingle object.</td>
           <td align="right" valign="top">
             
             
@@ -123,25 +102,7 @@ Can optionally be called with sprite to add.</td>
         <tr>
           <td><span class="summary-sig"><a href="pyj2d.sprite.GroupSingle-class.html#add" class="summary-sig-name">add</a>(<span class="summary-sig-arg">self</span>,
         <span class="summary-sig-arg">sprite</span>)</span><br />
-      Add sprite to group, replacing existing sprite.</td>
-          <td align="right" valign="top">
-            
-            
-          </td>
-        </tr>
-      </table>
-      
-    </td>
-  </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td><span class="summary-sig"><a href="pyj2d.sprite.GroupSingle-class.html#update" class="summary-sig-name">update</a>(<span class="summary-sig-arg">self</span>,
-        <span class="summary-sig-arg">*args</span>)</span><br />
-      Update sprite by calling Sprite.update.</td>
+      Add sprite to group.</td>
           <td align="right" valign="top">
             
             
@@ -165,7 +126,8 @@ Can optionally be called with sprite to add.</td>
       <code><a href="pyj2d.sprite.Group-class.html#empty">empty</a></code>,
       <code><a href="pyj2d.sprite.Group-class.html#has">has</a></code>,
       <code><a href="pyj2d.sprite.Group-class.html#remove">remove</a></code>,
-      <code><a href="pyj2d.sprite.Group-class.html#sprites">sprites</a></code>
+      <code><a href="pyj2d.sprite.Group-class.html#sprites">sprites</a></code>,
+      <code><a href="pyj2d.sprite.Group-class.html#update">update</a></code>
       </p>
     <p class="indent-wrapped-lines"><b>Inherited from <code>object</code></b>:
       <code>__delattr__</code>,
@@ -179,6 +141,22 @@ Can optionally be called with sprite to add.</td>
       <code>__sizeof__</code>,
       <code>__subclasshook__</code>
       </p>
+    </td>
+  </tr>
+</table>
+<!-- ==================== CLASS VARIABLES ==================== -->
+<a name="section-ClassVariables"></a>
+<table class="summary" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Class Variables</span></td>
+</tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a name="sprite"></a><span class="summary-name">sprite</span> = <code title="property(_get_sprite, _set_sprite, _del_sprite)">property(_get_sprite, _set_sprite, _del_sprite)</code>
     </td>
   </tr>
 </table>
@@ -223,8 +201,9 @@ Can optionally be called with sprite to add.</td>
     </td>
   </tr></table>
   
-  Return GroupSingle, a Group subclass that holds a single sprite.
-Can optionally be called with sprite to add.
+  <p>Initialize GroupSingle object.</p>
+<p>Group subclass that holds a single sprite.
+Can optionally be called with sprite to add.</p>
   <dl class="fields">
     <dt>Overrides:
         object.__init__
@@ -247,33 +226,11 @@ Can optionally be called with sprite to add.
     </td>
   </tr></table>
   
-  Add sprite to group, replacing existing sprite.
+  <p>Add sprite to group.</p>
+<p>Addition replaces existing sprite.</p>
   <dl class="fields">
     <dt>Overrides:
         <a href="pyj2d.sprite.Group-class.html#add">Group.add</a>
-    </dt>
-  </dl>
-</td></tr></table>
-</div>
-<a name="update"></a>
-<div>
-<table class="details" border="1" cellpadding="3"
-       cellspacing="0" width="100%" bgcolor="white">
-<tr><td>
-  <table width="100%" cellpadding="0" cellspacing="0" border="0">
-  <tr valign="top"><td>
-  <h3 class="epydoc"><span class="sig"><span class="sig-name">update</span>(<span class="sig-arg">self</span>,
-        <span class="sig-arg">*args</span>)</span>
-  </h3>
-  </td><td align="right" valign="top"
-    >&nbsp;
-    </td>
-  </tr></table>
-  
-  Update sprite by calling Sprite.update.
-  <dl class="fields">
-    <dt>Overrides:
-        <a href="pyj2d.sprite.Group-class.html#update">Group.update</a>
     </dt>
   </dl>
 </td></tr></table>
@@ -310,7 +267,7 @@ Can optionally be called with sprite to add.
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:29 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:10:46 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"

@@ -34,7 +34,7 @@
       <th class="navbar" align="right" width="100%">
         <table border="0" cellpadding="0" cellspacing="0">
           <tr><th class="navbar" align="center"
-            ><a href="https://gatc.ca/projects/pyjsdl-ts" target="_top">Pyjsdl Module</a></th>
+            ><a href="https://gatc.ca/projects/pyjsdl-webgl" target="_top">Pyjsdl Module</a></th>
           </tr></table></th>
   </tr>
 </table>
@@ -55,6 +55,26 @@
 </table>
 <!-- ==================== MODULE DESCRIPTION ==================== -->
 <h1 class="epydoc">Module transform</h1><p class="nomargin-top"></p>
+<p><strong>Transform module</strong></p>
+<p>The module provides surface transformation functionality.</p>
+
+<!-- ==================== CLASSES ==================== -->
+<a name="section-Classes"></a>
+<table class="summary" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr bgcolor="#70b0f0" class="table-header">
+  <td align="left" colspan="2" class="table-header">
+    <span class="table-header">Classes</span></td>
+</tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+        <a href="pyjsdl.transform.GLTransform-class.html" class="summary-name">GLTransform</a><br />
+      Descriptor returned by transform fns when GL mode is active.
+    </td>
+  </tr>
+</table>
 <!-- ==================== FUNCTIONS ==================== -->
 <a name="section-Functions"></a>
 <table class="summary" border="1" cellpadding="3"
@@ -69,8 +89,43 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="rotate"></a><span class="summary-sig-name">rotate</span>(<span class="summary-sig-arg">surface</span>,
-        <span class="summary-sig-arg">angle</span>)</span><br />
+          <td><span class="summary-sig"><a href="pyjsdl.transform-module.html#set_use_gl" class="summary-sig-name">set_use_gl</a>(<span class="summary-sig-arg">flag</span>)</span><br />
+      Enable (flag truthy) or disable GPU-native transforms for this module.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a name="get_use_gl"></a><span class="summary-sig-name">get_use_gl</span>()</span><br />
+      Return whether GPU-native transforms are enabled module-wide.</td>
+          <td align="right" valign="top">
+            
+            
+          </td>
+        </tr>
+      </table>
+      
+    </td>
+  </tr>
+<tr>
+    <td width="15%" align="right" valign="top" class="summary">
+      <span class="summary-type">&nbsp;</span>
+    </td><td class="summary">
+      <table width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><span class="summary-sig"><a href="pyjsdl.transform-module.html#rotate" class="summary-sig-name">rotate</a>(<span class="summary-sig-arg">surface</span>,
+        <span class="summary-sig-arg">angle</span>,
+        <span class="summary-sig-arg">use_gl</span>=<span class="summary-sig-default">None</span>)</span><br />
       Return Surface rotated by the given angle.</td>
           <td align="right" valign="top">
             
@@ -87,9 +142,10 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="rotozoom"></a><span class="summary-sig-name">rotozoom</span>(<span class="summary-sig-arg">surface</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.transform-module.html#rotozoom" class="summary-sig-name">rotozoom</a>(<span class="summary-sig-arg">surface</span>,
         <span class="summary-sig-arg">angle</span>,
-        <span class="summary-sig-arg">size</span>)</span><br />
+        <span class="summary-sig-arg">size</span>,
+        <span class="summary-sig-arg">use_gl</span>=<span class="summary-sig-default">None</span>)</span><br />
       Return Surface rotated and resized by the given angle and size.</td>
           <td align="right" valign="top">
             
@@ -106,11 +162,11 @@
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="scale"></a><span class="summary-sig-name">scale</span>(<span class="summary-sig-arg">surface</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.transform-module.html#scale" class="summary-sig-name">scale</a>(<span class="summary-sig-arg">surface</span>,
         <span class="summary-sig-arg">size</span>,
-        <span class="summary-sig-arg">dest</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Return Surface resized by the given size.
-An optional destination surface can be provided.</td>
+        <span class="summary-sig-arg">dest</span>=<span class="summary-sig-default">None</span>,
+        <span class="summary-sig-arg">use_gl</span>=<span class="summary-sig-default">None</span>)</span><br />
+      Return Surface resized by the given size.</td>
           <td align="right" valign="top">
             
             
@@ -126,10 +182,10 @@ An optional destination surface can be provided.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="smoothscale"></a><span class="summary-sig-name">smoothscale</span>(<span class="summary-sig-arg">surface</span>,
-        <span class="summary-sig-arg">size</span>)</span><br />
-      Calls scale().
-Return Surface resized by the given size.</td>
+          <td><span class="summary-sig"><a href="pyjsdl.transform-module.html#smoothscale" class="summary-sig-name">smoothscale</a>(<span class="summary-sig-arg">surface</span>,
+        <span class="summary-sig-arg">size</span>,
+        <span class="summary-sig-arg">use_gl</span>=<span class="summary-sig-default">None</span>)</span><br />
+      Return Surface resized by the given size.</td>
           <td align="right" valign="top">
             
             
@@ -145,10 +201,10 @@ Return Surface resized by the given size.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="scale2x"></a><span class="summary-sig-name">scale2x</span>(<span class="summary-sig-arg">surface</span>,
-        <span class="summary-sig-arg">dest</span>=<span class="summary-sig-default">None</span>)</span><br />
-      Return Surface resized to twice its size.
-An optional destination surface can be provided.</td>
+          <td><span class="summary-sig"><a href="pyjsdl.transform-module.html#scale2x" class="summary-sig-name">scale2x</a>(<span class="summary-sig-arg">surface</span>,
+        <span class="summary-sig-arg">dest</span>=<span class="summary-sig-default">None</span>,
+        <span class="summary-sig-arg">use_gl</span>=<span class="summary-sig-default">None</span>)</span><br />
+      Return Surface resized to twice its size.</td>
           <td align="right" valign="top">
             
             
@@ -164,9 +220,10 @@ An optional destination surface can be provided.</td>
     </td><td class="summary">
       <table width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr>
-          <td><span class="summary-sig"><a name="flip"></a><span class="summary-sig-name">flip</span>(<span class="summary-sig-arg">surface</span>,
+          <td><span class="summary-sig"><a href="pyjsdl.transform-module.html#flip" class="summary-sig-name">flip</a>(<span class="summary-sig-arg">surface</span>,
         <span class="summary-sig-arg">xbool</span>=<span class="summary-sig-default">True</span>,
-        <span class="summary-sig-arg">ybool</span>=<span class="summary-sig-default">False</span>)</span><br />
+        <span class="summary-sig-arg">ybool</span>=<span class="summary-sig-default">False</span>,
+        <span class="summary-sig-arg">use_gl</span>=<span class="summary-sig-default">None</span>)</span><br />
       Return Surface that is flipped horizontally, vertically, or both.</td>
           <td align="right" valign="top">
             
@@ -178,22 +235,194 @@ An optional destination surface can be provided.</td>
     </td>
   </tr>
 </table>
-<!-- ==================== VARIABLES ==================== -->
-<a name="section-Variables"></a>
-<table class="summary" border="1" cellpadding="3"
+<!-- ==================== FUNCTION DETAILS ==================== -->
+<a name="section-FunctionDetails"></a>
+<table class="details" border="1" cellpadding="3"
        cellspacing="0" width="100%" bgcolor="white">
 <tr bgcolor="#70b0f0" class="table-header">
   <td align="left" colspan="2" class="table-header">
-    <span class="table-header">Variables</span></td>
+    <span class="table-header">Function Details</span></td>
 </tr>
-<tr>
-    <td width="15%" align="right" valign="top" class="summary">
-      <span class="summary-type">&nbsp;</span>
-    </td><td class="summary">
-        <a name="__doc__"></a><span class="summary-name">__doc__</span> = <code title="'Surface transformation'">'Surface transformation'</code>
-    </td>
-  </tr>
 </table>
+<a name="set_use_gl"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">set_use_gl</span>(<span class="sig-arg">flag</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Enable (flag truthy) or disable GPU-native transforms for this module.</p>
+<p>When enabled, transform functions return a GLTransform descriptor
+applied on the GPU at blit time instead of a rasterized Surface.
+pyjsdl/browser only. A per-call use_gl keyword (None follows the
+global, True forces the GPU path, False the CPU path) overrides
+this global for that call.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="rotate"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">rotate</span>(<span class="sig-arg">surface</span>,
+        <span class="sig-arg">angle</span>,
+        <span class="sig-arg">use_gl</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return Surface rotated by the given angle.</p>
+<p>use_gl (keyword) selects the transform path for this call: None
+(default) follows the module global (set_use_gl), True returns a
+GLTransform descriptor applied on the GPU at blit time, False forces
+the pygame-compatible CPU (rasterized Surface) path.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="rotozoom"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">rotozoom</span>(<span class="sig-arg">surface</span>,
+        <span class="sig-arg">angle</span>,
+        <span class="sig-arg">size</span>,
+        <span class="sig-arg">use_gl</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return Surface rotated and resized by the given angle and size.</p>
+<p>use_gl (keyword) selects the transform path for this call: None
+(default) follows the module global (set_use_gl), True returns a
+GLTransform descriptor (GPU rotation + scale at blit time), False
+forces the pygame-compatible CPU (rasterized Surface) path.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="scale"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">scale</span>(<span class="sig-arg">surface</span>,
+        <span class="sig-arg">size</span>,
+        <span class="sig-arg">dest</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">use_gl</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return Surface resized by the given size.</p>
+<p>An optional destination surface can be provided (ignored when use_gl is
+true, since a GPU transform cannot be written into a 2D dest surface).</p>
+<p>use_gl (keyword) selects the transform path for this call: None
+(default) follows the module global (set_use_gl), True returns a
+GLTransform descriptor (GPU scale at blit time), False forces the
+pygame-compatible CPU (rasterized Surface) path.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="smoothscale"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">smoothscale</span>(<span class="sig-arg">surface</span>,
+        <span class="sig-arg">size</span>,
+        <span class="sig-arg">use_gl</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return Surface resized by the given size.</p>
+<p>Calls scale(). use_gl (keyword) is forwarded: None (default) follows
+the module global (set_use_gl), True returns a GLTransform
+descriptor, False forces the pygame-compatible CPU path.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="scale2x"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">scale2x</span>(<span class="sig-arg">surface</span>,
+        <span class="sig-arg">dest</span>=<span class="sig-default">None</span>,
+        <span class="sig-arg">use_gl</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return Surface resized to twice its size.</p>
+<p>An optional destination surface can be provided. use_gl (keyword) is
+forwarded to scale(): None (default) follows the module global
+(set_use_gl), True returns a GLTransform descriptor, False
+forces the pygame-compatible CPU path.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<a name="flip"></a>
+<div>
+<table class="details" border="1" cellpadding="3"
+       cellspacing="0" width="100%" bgcolor="white">
+<tr><td>
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr valign="top"><td>
+  <h3 class="epydoc"><span class="sig"><span class="sig-name">flip</span>(<span class="sig-arg">surface</span>,
+        <span class="sig-arg">xbool</span>=<span class="sig-default">True</span>,
+        <span class="sig-arg">ybool</span>=<span class="sig-default">False</span>,
+        <span class="sig-arg">use_gl</span>=<span class="sig-default">None</span>)</span>
+  </h3>
+  </td><td align="right" valign="top"
+    >&nbsp;
+    </td>
+  </tr></table>
+  
+  <p>Return Surface that is flipped horizontally, vertically, or both.</p>
+<p>use_gl (keyword) selects the transform path for this call: None
+(default) follows the module global (set_use_gl), True returns a
+GLTransform descriptor (GPU flip via negative sprite scale at blit time),
+False forces the pygame-compatible CPU (rasterized Surface) path.</p>
+  <dl class="fields">
+  </dl>
+</td></tr></table>
+</div>
+<br />
 <!-- ==================== NAVIGATION BAR ==================== -->
 <table class="navbar" border="0" width="100%" cellpadding="0"
        bgcolor="#a0c0ff" cellspacing="0">
@@ -218,14 +447,14 @@ An optional destination surface can be provided.</td>
       <th class="navbar" align="right" width="100%">
         <table border="0" cellpadding="0" cellspacing="0">
           <tr><th class="navbar" align="center"
-            ><a href="https://gatc.ca/projects/pyjsdl-ts" target="_top">Pyjsdl Module</a></th>
+            ><a href="https://gatc.ca/projects/pyjsdl-webgl" target="_top">Pyjsdl Module</a></th>
           </tr></table></th>
   </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
-    Generated by Epydoc 3.0.1 on Sat Dec  4 18:31:57 2021
+    Generated by Epydoc 3.0.1 on Thu Dec 31 22:22:14 2026
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"
