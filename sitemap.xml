@@ -5,7 +5,7 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
 <url>
 <loc>https://gatc.ca/</loc>
-<lastmod>2026-12-31T01:42:51-00:00</lastmod>
+<lastmod>2026-12-31T20:34:40-00:00</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.5</priority>
 </url>
@@ -69,6 +69,27 @@ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://gatc.ca/projects/interphase-pack/</loc>
 <lastmod>2010-10-11T12:49:00-04:00</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+
+<url>
+<loc>https://gatc.ca/projects/interphase-ts/doc</loc>
+<lastmod>2026-12-31T19:30:00-05:00</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+
+<url>
+<loc>https://gatc.ca/projects/interphase-ts/versions/</loc>
+<lastmod>2026-12-31T19:30:00-05:00</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+
+<url>
+<loc>https://gatc.ca/projects/interphase-ts/</loc>
+<lastmod>2026-12-31T19:30:00-05:00</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
