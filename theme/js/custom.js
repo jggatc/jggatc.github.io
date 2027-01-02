@@ -47,6 +47,7 @@ function appSource(app) {
     'biomorph-evolve.js': '/apps/pyjsdl-ts/biomorph-evolve-app/__target__/' + app,
     'brownian.js': '/apps/pyjsdl-ts/brownian-motion-app/__target__/' + app,
     'serpentduel.html': '/apps/pyjsdl/serpentduel/' + app,
+    'serpentduel-webgl.html': '/apps/pyjsdl-webgl/serpentduel/' + app,
     'draw-pad.js': '/apps/pyjsdl-ts/draw-pad/__target__/' + app,
     'serpentduel-app.html': '/apps/pyjsdl/app/' + app,
     'microbe-bacterium-app.html': '/apps/pyjsdl/app/' + app,
@@ -54,6 +55,7 @@ function appSource(app) {
     'cell.html': '/apps/pyjsdl/cell/' + app, 
     'nexus.html': '/apps/pyjsdl/nexus/' + app,
     'interphase-demo.html': '/apps/pyjsdl/app/' + app,
+    'interphase-ts-demo.html': '/apps/pyjsdl-webgl/app/' + app,
     'chimp.html': '/apps/pyjsdl/demo/' + app,
     'aliens.html': '/apps/pyjsdl/demo/' + app,
     'stars.html': '/apps/pyjsdl/demo/' + app
