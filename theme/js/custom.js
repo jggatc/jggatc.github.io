@@ -55,7 +55,7 @@ function appSource(app) {
     'cell.html': '/apps/pyjsdl/cell/' + app, 
     'nexus.html': '/apps/pyjsdl/nexus/' + app,
     'interphase-demo.html': '/apps/pyjsdl/app/' + app,
-    'interphase-ts-demo.html': '/apps/pyjsdl-webgl/app/' + app,
+    'interphase-ts-demo.html': '/apps/pyjsdl-webgl/interphase-demo/' + app,
     'chimp.html': '/apps/pyjsdl/demo/' + app,
     'aliens.html': '/apps/pyjsdl/demo/' + app,
     'stars.html': '/apps/pyjsdl/demo/' + app
